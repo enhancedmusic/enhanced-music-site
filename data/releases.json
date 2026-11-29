@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T00:42:38+00:00",
- "today": "2026-11-28",
+ "generated_at": "2026-11-29T00:40:42+00:00",
+ "today": "2026-11-29",
  "labels": [
   "Enhanced Recordings",
   "Enhanced Progressive",
@@ -9,23 +9,6 @@
   "Shapes Of Solitude"
  ],
  "releases": [
-  {
-   "label": "Colorize",
-   "title": "Hide",
-   "artists": "L.GU. & JOSEFINA",
-   "release_type": "Single",
-   "release_date": "2026-11-27",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273450a3a98ef52e2915b3d876f",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273450a3a98ef52e2915b3d876f",
-   "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/twcdemg8/hide",
-   "songshare_url": "https://songshare.com/track/twcdemg8",
-   "track_count": 1,
-   "album_id": null,
-   "track_ids": [
-    "twcdemg8"
-   ]
-  },
   {
    "label": "Enhanced Progressive",
    "title": "Enhanced Progressive pres. Signals 001",
@@ -43,6 +26,23 @@
     "eabndzix",
     "dnq9pu0v",
     "e2aog7ji"
+   ]
+  },
+  {
+   "label": "Colorize",
+   "title": "Hide",
+   "artists": "L.GU. & JOSEFINA",
+   "release_type": "Single",
+   "release_date": "2026-11-27",
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273450a3a98ef52e2915b3d876f",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273450a3a98ef52e2915b3d876f",
+   "spotify_url": null,
+   "songstats_url": "https://songstats.com/track/twcdemg8/hide",
+   "songshare_url": "https://songshare.com/track/twcdemg8",
+   "track_count": 1,
+   "album_id": null,
+   "track_ids": [
+    "twcdemg8"
    ]
   },
   {
@@ -71,10 +71,10 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b273447a41a38a89b5052ec2efda",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273447a41a38a89b5052ec2efda",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/0hfj7bal",
+   "songstats_url": "https://songstats.com/track/0hfj7bal/pralaya",
    "songshare_url": "https://songshare.com/track/0hfj7bal",
    "track_count": 1,
-   "album_id": null,
+   "album_id": "wnteoiv7",
    "track_ids": [
     "0hfj7bal"
    ]
@@ -182,7 +182,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b273442e3e37edd32b1c4472db0d",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273442e3e37edd32b1c4472db0d",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/v7bxnt04",
+   "songstats_url": "https://songstats.com/track/v7bxnt04/susupti-deep-wave",
    "songshare_url": "https://songshare.com/track/v7bxnt04",
    "track_count": 2,
    "album_id": "yqnr38ae",
@@ -268,7 +268,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b273d36388b1ebac7b91ea82e75a",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273d36388b1ebac7b91ea82e75a",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/6a8fwpuy",
+   "songstats_url": "https://songstats.com/track/6a8fwpuy/nirvikalpa-subtle-motion",
    "songshare_url": "https://songshare.com/track/6a8fwpuy",
    "track_count": 2,
    "album_id": "u1jfbdsz",
@@ -286,10 +286,10 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b273983fb8c3dc755a10e758a447",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273983fb8c3dc755a10e758a447",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/8fjul9nc",
+   "songstats_url": "https://songstats.com/track/8fjul9nc/held-by-nothingness",
    "songshare_url": "https://songshare.com/track/8fjul9nc",
    "track_count": 1,
-   "album_id": null,
+   "album_id": "gsaxi84d",
    "track_ids": [
     "8fjul9nc"
    ]
@@ -365,10 +365,10 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b273586bbd8fe51d4968f83493ac",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273586bbd8fe51d4968f83493ac",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/zfbda361",
+   "songstats_url": "https://songstats.com/track/zfbda361/the-softest-somewhere",
    "songshare_url": "https://songshare.com/track/zfbda361",
    "track_count": 1,
-   "album_id": null,
+   "album_id": "9j8wxq3f",
    "track_ids": [
     "zfbda361"
    ]
@@ -766,10 +766,10 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b2732e6c4ac2f589b205d3ef0eec",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2732e6c4ac2f589b205d3ef0eec",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/57gyq3ve",
+   "songstats_url": "https://songstats.com/track/57gyq3ve/orbiting-rem",
    "songshare_url": "https://songshare.com/track/57gyq3ve",
    "track_count": 1,
-   "album_id": null,
+   "album_id": "648rbv21",
    "track_ids": [
     "57gyq3ve"
    ]
@@ -783,7 +783,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b273f4255de3e4f3a4bf88911edd",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273f4255de3e4f3a4bf88911edd",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/8lw0q9gd",
+   "songstats_url": "https://songstats.com/track/8lw0q9gd/waves-of-beauty",
    "songshare_url": "https://songshare.com/track/8lw0q9gd",
    "track_count": 2,
    "album_id": "vcq1xfld",
@@ -927,7 +927,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b2739df7b3b40564854f60188896",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2739df7b3b40564854f60188896",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/yk0egbo3",
+   "songstats_url": "https://songstats.com/track/yk0egbo3/13th-density-avyakta",
    "songshare_url": "https://songshare.com/track/yk0egbo3",
    "track_count": 2,
    "album_id": "arv52zbi",
@@ -979,7 +979,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b273eb100ac80ce2fb7012d99274",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273eb100ac80ce2fb7012d99274",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/qao5tbvx",
+   "songstats_url": "https://songstats.com/track/qao5tbvx/layers-of-breath",
    "songshare_url": "https://songshare.com/track/qao5tbvx",
    "track_count": 2,
    "album_id": "d8s6ark5",
@@ -1146,7 +1146,8 @@
    "track_count": 2,
    "album_id": null,
    "track_ids": [
-    "ha1ivzru"
+    "ha1ivzru",
+    "pv7lx2ui"
    ]
   },
   {
@@ -1299,7 +1300,8 @@
    "track_count": 2,
    "album_id": null,
    "track_ids": [
-    "u86gizq1"
+    "u86gizq1",
+    "ju8sdnx3"
    ]
   },
   {
@@ -1311,7 +1313,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b2739a2709d81a3739acc7fbcb44",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2739a2709d81a3739acc7fbcb44",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/srfyu084",
+   "songstats_url": "https://songstats.com/track/srfyu084/dawn-for-the-soul",
    "songshare_url": "https://songshare.com/track/srfyu084",
    "track_count": 1,
    "album_id": null,
@@ -1401,7 +1403,8 @@
    "track_count": 2,
    "album_id": null,
    "track_ids": [
-    "z4nxdt2i"
+    "z4nxdt2i",
+    "av4uw0qh"
    ]
   },
   {
@@ -1600,7 +1603,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b2737edda03e1be6a39d435157e5",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2737edda03e1be6a39d435157e5",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/3vx7y10o",
+   "songstats_url": "https://songstats.com/track/3vx7y10o/lightforms",
    "songshare_url": "https://songshare.com/track/3vx7y10o",
    "track_count": 2,
    "album_id": null,
@@ -1669,7 +1672,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b2734c1a30e69ca8502c59788d0b",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2734c1a30e69ca8502c59788d0b",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/f4rmhzep",
+   "songstats_url": "https://songstats.com/track/f4rmhzep/before-language",
    "songshare_url": "https://songshare.com/track/f4rmhzep",
    "track_count": 1,
    "album_id": null,
@@ -1737,7 +1740,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b27358e72f6640077269d5f5276e",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27358e72f6640077269d5f5276e",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/s263ovme",
+   "songstats_url": "https://songstats.com/track/s263ovme/equinox",
    "songshare_url": "https://songshare.com/track/s263ovme",
    "track_count": 1,
    "album_id": null,
@@ -1890,7 +1893,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b273769363896a255a1893d1e026",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273769363896a255a1893d1e026",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/pc15km39",
+   "songstats_url": "https://songstats.com/track/pc15km39/sense-of-absence",
    "songshare_url": "https://songshare.com/track/pc15km39",
    "track_count": 1,
    "album_id": null,
@@ -2485,7 +2488,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b2731b8846fee5c7d5933fd49f6d",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2731b8846fee5c7d5933fd49f6d",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/1vx60wiy",
+   "songstats_url": "https://songstats.com/track/1vx60wiy/soma-drift",
    "songshare_url": "https://songshare.com/track/1vx60wiy",
    "track_count": 2,
    "album_id": null,
@@ -2809,7 +2812,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b2736eccdbab385f3c6a07324f52",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2736eccdbab385f3c6a07324f52",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/d0quyjne",
+   "songstats_url": "https://songstats.com/track/d0quyjne/journey-of-the-stratosphere",
    "songshare_url": "https://songshare.com/track/d0quyjne",
    "track_count": 1,
    "album_id": null,
@@ -2826,7 +2829,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b27350a242ee24eeb1c3513b2bd6",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27350a242ee24eeb1c3513b2bd6",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/uzxvo03f",
+   "songstats_url": "https://songstats.com/track/uzxvo03f/an-open-window",
    "songshare_url": "https://songshare.com/track/uzxvo03f",
    "track_count": 2,
    "album_id": null,
@@ -2844,7 +2847,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b27396c4d493d735279ecf0648c5",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27396c4d493d735279ecf0648c5",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/7yr3zkiw",
+   "songstats_url": "https://songstats.com/track/7yr3zkiw/immersion",
    "songshare_url": "https://songshare.com/track/7yr3zkiw",
    "track_count": 1,
    "album_id": null,
@@ -2861,7 +2864,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b273b36617e6fbdd6c5e93978617",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273b36617e6fbdd6c5e93978617",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/6p2tky8j",
+   "songstats_url": "https://songstats.com/track/6p2tky8j/lightworker",
    "songshare_url": "https://songshare.com/track/6p2tky8j",
    "track_count": 1,
    "album_id": null,
@@ -2878,7 +2881,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b2730807abf15f1833a434923a3e",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2730807abf15f1833a434923a3e",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/k348mova",
+   "songstats_url": "https://songstats.com/track/k348mova/eternally-generative",
    "songshare_url": "https://songshare.com/track/k348mova",
    "track_count": 2,
    "album_id": null,
@@ -2896,7 +2899,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b273c62462665d5247a0e79e8dca",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273c62462665d5247a0e79e8dca",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/cexp17r9",
+   "songstats_url": "https://songstats.com/track/cexp17r9/where-the-light-first-speaks",
    "songshare_url": "https://songshare.com/track/cexp17r9",
    "track_count": 10,
    "album_id": null,
@@ -2922,7 +2925,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b2732b61122d49967dc9e3cbd7b6",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2732b61122d49967dc9e3cbd7b6",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/tgde9l6y",
+   "songstats_url": "https://songstats.com/track/tgde9l6y/amor-infinitudes",
    "songshare_url": "https://songshare.com/track/tgde9l6y",
    "track_count": 2,
    "album_id": null,
@@ -2940,7 +2943,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b2730b5f8addb392061b307ed2e3",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2730b5f8addb392061b307ed2e3",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/i9bwq5v1",
+   "songstats_url": "https://songstats.com/track/i9bwq5v1/moonspell",
    "songshare_url": "https://songshare.com/track/i9bwq5v1",
    "track_count": 9,
    "album_id": null,
@@ -2965,7 +2968,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b27347422058ea08bd8da87bc8c2",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27347422058ea08bd8da87bc8c2",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/wlbj96gm",
+   "songstats_url": "https://songstats.com/track/wlbj96gm/where-the-silence-walks",
    "songshare_url": "https://songshare.com/track/wlbj96gm",
    "track_count": 1,
    "album_id": null,
@@ -2982,7 +2985,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b273de15808b8891832054503ee5",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273de15808b8891832054503ee5",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/83hmbluz",
+   "songstats_url": "https://songstats.com/track/83hmbluz/the-rooted-ascent",
    "songshare_url": "https://songshare.com/track/83hmbluz",
    "track_count": 1,
    "album_id": null,
@@ -2999,7 +3002,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b27312a65ace0bab2d8a6a76aff6",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27312a65ace0bab2d8a6a76aff6",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/pa6e7cfk",
+   "songstats_url": "https://songstats.com/track/pa6e7cfk/parthenia-glow",
    "songshare_url": "https://songshare.com/track/pa6e7cfk",
    "track_count": 1,
    "album_id": null,
@@ -3016,7 +3019,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b2731a185c13eb708f3e823b45fa",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2731a185c13eb708f3e823b45fa",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/2nkt1i68",
+   "songstats_url": "https://songstats.com/track/2nkt1i68/gravity-s-prayer",
    "songshare_url": "https://songshare.com/track/2nkt1i68",
    "track_count": 1,
    "album_id": null,
@@ -3033,7 +3036,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b273fb8ecfea45ad38607b13d8be",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273fb8ecfea45ad38607b13d8be",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/cbvxg9f5",
+   "songstats_url": "https://songstats.com/track/cbvxg9f5/navarana",
    "songshare_url": "https://songshare.com/track/cbvxg9f5",
    "track_count": 1,
    "album_id": null,
@@ -3050,7 +3053,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b2730e3ce975c9fbedee0aa0152c",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2730e3ce975c9fbedee0aa0152c",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/g31tmd8q",
+   "songstats_url": "https://songstats.com/track/g31tmd8q/new-moon-ritual",
    "songshare_url": "https://songshare.com/track/g31tmd8q",
    "track_count": 6,
    "album_id": null,
@@ -3072,7 +3075,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b273854b8db4e58ef75706a15113",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273854b8db4e58ef75706a15113",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/xrzeq104",
+   "songstats_url": "https://songstats.com/track/xrzeq104/111-portal",
    "songshare_url": "https://songshare.com/track/xrzeq104",
    "track_count": 1,
    "album_id": null,
@@ -3089,7 +3092,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b2736fb7191aa91e14060f3357c5",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2736fb7191aa91e14060f3357c5",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/q7nslh2o",
+   "songstats_url": "https://songstats.com/track/q7nslh2o/celestial-voices",
    "songshare_url": "https://songshare.com/track/q7nslh2o",
    "track_count": 1,
    "album_id": null,
@@ -3106,7 +3109,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b27366b203f6ec90d4a459a3bb7f",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27366b203f6ec90d4a459a3bb7f",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/8dgn59ab",
+   "songstats_url": "https://songstats.com/track/8dgn59ab/my-body-is-aligned-174hz",
    "songshare_url": "https://songshare.com/track/8dgn59ab",
    "track_count": 10,
    "album_id": null,
@@ -3132,7 +3135,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b2739e5b7fb344477d4e35721e2a",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2739e5b7fb344477d4e35721e2a",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/7rame0qo",
+   "songstats_url": "https://songstats.com/track/7rame0qo/iridae",
    "songshare_url": "https://songshare.com/track/7rame0qo",
    "track_count": 1,
    "album_id": null,
@@ -3149,7 +3152,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b27341fe5365df6bc3a593c29ec4",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27341fe5365df6bc3a593c29ec4",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/svt472bu",
+   "songstats_url": "https://songstats.com/track/svt472bu/synthesize-you",
    "songshare_url": "https://songshare.com/track/svt472bu",
    "track_count": 1,
    "album_id": null,
