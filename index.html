@@ -103,11 +103,11 @@ const tiles=P.length?P.map(p=>`<a href="${esc(su)}" target="_blank" rel="noopene
 const bgi=P[0]&&P[0].image_url?P[0].image_url:'';
 return `<div class="sl"><div class="bg" style="background-image:url('${esc(bgi)}')"></div><div class="in">${tiles?`<div class="m"><div class="tiles">${tiles}</div></div>`:''}<div class="x"><div class="tag">Store</div><h1>Limited edition vinyl</h1><p>The latest vinyl pressings from Enhanced and Colorize.</p><a class="btn" href="${esc(su)}" target="_blank" rel="noopener">Shop the store</a></div></div></div>`}
 function buildCar(){const out=[];
+out.push(slideStore());
 if(ES[0])out.push(slideEp(ES[0],'Latest Enhanced Sessions'));
 const rr=R.slice();if(rr[0])out.push(slideRel(rr[0],'New release'));
-const ep=rr.find((r,i)=>i>0&&r.release_type&&r.release_type!=='Single');if(ep)out.push(slideRel(ep,'New '+ep.release_type));
-else if(rr[1])out.push(slideRel(rr[1],'New release'));
-out.push(slideStore());N=out.length;
+rr.filter((r,i)=>i>0&&r.release_type==='Album').slice(0,3).forEach(al=>out.push(slideRel(al,'New album')));
+N=out.length;
 $('slides').innerHTML=out.join('');
 $('dots').innerHTML=out.map((_,i)=>`<button data-i="${i}" aria-label="Slide ${i+1}"></button>`).join('');
 $('dots').onclick=e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i)};
