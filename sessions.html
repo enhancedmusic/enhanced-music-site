@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'; frame-src https://drop.cobrand.com; object-src 'none'; base-uri 'self'; form-action 'self' https://drop.cobrand.com"><meta name="referrer" content="strict-origin-when-cross-origin"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png" media="(prefers-color-scheme: light)"><link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32-dark.png" media="(prefers-color-scheme: dark)"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png"><title>Enhanced Sessions – Enhanced Music</title>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -72,13 +72,13 @@ footer{padding:32px 20px}.fl{gap:20px}.eg{grid-template-columns:1fr}
 document.body.dataset.h='D';
 const $=id=>document.getElementById(id);
 const fmt=d=>new Date(d).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));const sU=u=>/^https?:\/\//i.test(String(u||''))?u:'#';
 let R=[],N=30;
 function fb(i){if(/maxresdefault/.test(i.src)){i.src=i.src.replace('maxresdefault','hqdefault')}else{ph(i)}}
-function thumb(e){return `<img class="img wd" loading="lazy" alt="${esc(e.title)}" src="${esc(e.thumbnail_url)}" data-n="${e.number}" onerror="fb(this)" onload="if(this.naturalWidth<=120)fb(this)">`}
+function thumb(e){return `<img class="img wd" loading="lazy" alt="${esc(e.title)}" src="${esc(e.thumbnail_url)}" data-n="${esc(e.number)}" onerror="fb(this)" onload="if(this.naturalWidth<=120)fb(this)">`}
 function ph(i){const d=document.createElement('div');d.className=i.className.replace('img','')+' phv';d.innerHTML='<span>ENHANCED SESSIONS</span><b>'+i.dataset.n+'</b>';i.replaceWith(d)}
 function draw(){const sh=R.slice(0,N);
-$('rels').innerHTML=sh.map(e=>`<a class="card" href="${esc(e.url)}" target="_blank" rel="noopener">${thumb(e)}<div class="t">${e.number}: ${esc(e.guest)}</div><div class="s">Hosted by ${esc(e.host)} · ${fmt(e.published_at)}</div></a>`).join('');
+$('rels').innerHTML=sh.map(e=>`<a class="card" href="${esc(sU(e.url))}" target="_blank" rel="noopener">${thumb(e)}<div class="t">${esc(e.number)}: ${esc(e.guest)}</div><div class="s">Hosted by ${esc(e.host)} · ${fmt(e.published_at)}</div></a>`).join('');
 $('more').style.display=R.length>N?'inline-block':'none'}
 $('more').onclick=()=>{N+=30;draw()};
 (async()=>{try{const r=await (await fetch('data/sessions.json',{cache:'no-store'})).json();R=r.episodes.slice().sort((a,b)=>b.published_at.localeCompare(a.published_at)||b.number-a.number);

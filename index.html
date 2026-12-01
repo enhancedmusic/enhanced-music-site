@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'; frame-src https://drop.cobrand.com; object-src 'none'; base-uri 'self'; form-action 'self' https://drop.cobrand.com"><meta name="referrer" content="strict-origin-when-cross-origin"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png" media="(prefers-color-scheme: light)"><link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32-dark.png" media="(prefers-color-scheme: dark)"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png"><title>Enhanced Music</title>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -73,21 +73,21 @@ footer{padding:32px 20px}.fl{gap:20px}.eg{grid-template-columns:1fr}
 <script>
 const $=id=>document.getElementById(id);
 const fmt=d=>new Date(d).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));const sU=u=>/^https?:\/\//i.test(String(u||''))?u:'#';
 async function j(p){const r=await fetch(p,{cache:'no-store'});if(!r.ok)throw new Error(p+' '+r.status);return r.json()}
 function fb(i){if(/maxresdefault/.test(i.src)){i.src=i.src.replace('maxresdefault','hqdefault')}else{ph(i)}}
-function thumb(e,cls){return `<img class="img ${cls}" loading="lazy" alt="${esc(e.title)}" src="${esc(e.thumbnail_url)}" data-n="${e.number}" onerror="fb(this)" onload="if(this.naturalWidth<=120)fb(this)">`}
+function thumb(e,cls){return `<img class="img ${cls}" loading="lazy" alt="${esc(e.title)}" src="${esc(e.thumbnail_url)}" data-n="${esc(e.number)}" onerror="fb(this)" onload="if(this.naturalWidth<=120)fb(this)">`}
 function ph(i){const d=document.createElement('div');d.className=i.className.replace('img','')+' phv';d.innerHTML='<span>ENHANCED SESSIONS</span><b>'+i.dataset.n+'</b>';i.replaceWith(d)}
 let R=[],ES=[],ST={},drawEps;
 function cols(){return getComputedStyle($('rels')).gridTemplateColumns.split(' ').length}
 function drawRels(){const list=R.slice(0,cols()*3);
-$('rels').innerHTML=list.map(r=>`<${(r.songshare_url||r.spotify_url)?'a href="'+esc(r.songshare_url||r.spotify_url)+'" target="_blank" rel="noopener"':'div'} class="card">${r.cover_url?`<img class="img sq" src="${esc(r.cover_url)}" alt="${esc(r.title)}">`:`<div class="ph">COVER ART</div>`}<div class="t">${esc(r.title)}</div><div class="s">${esc(r.artists)}</div><div class="s">${esc(r.label)} · ${fmt(r.release_date)}</div></${(r.songshare_url||r.spotify_url)?'a':'div'}>`).join('')}
+$('rels').innerHTML=list.map(r=>`<${(r.songshare_url||r.spotify_url)?'a href="'+esc(sU(r.songshare_url||r.spotify_url))+'" target="_blank" rel="noopener"':'div'} class="card">${r.cover_url?`<img class="img sq" src="${esc(r.cover_url)}" alt="${esc(r.title)}">`:`<div class="ph">COVER ART</div>`}<div class="t">${esc(r.title)}</div><div class="s">${esc(r.artists)}</div><div class="s">${esc(r.label)} · ${fmt(r.release_date)}</div></${(r.songshare_url||r.spotify_url)?'a':'div'}>`).join('')}
 function chips(){const L=[...new Set(R.map(r=>r.label))];let cur='';
 $('chips').innerHTML=['All',...L].map(l=>`<button class="chip${l==='All'?' on':''}" data-l="${l==='All'?'':esc(l)}">${esc(l)}</button>`).join('');
 $('chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));drawRels(b.dataset.l)}}
 (async()=>{const msgs=[];
 try{const s=await j('data/sessions.json'),E=s.episodes,h=E[0];ES=E;
-drawEps=()=>{const n=getComputedStyle($('eps')).gridTemplateColumns.split(' ').length*2;$('eps').innerHTML=ES.slice(0,n).map(e=>`<a class="card" href="${e.url}" target="_blank" rel="noopener">${thumb(e,'wd')}<div class="t">${e.number}: ${esc(e.guest)}</div><div class="s">Hosted by ${esc(e.host)} · ${fmt(e.published_at)}</div></a>`).join('')};drawEps();window.addEventListener('resize',drawEps);
+drawEps=()=>{const n=getComputedStyle($('eps')).gridTemplateColumns.split(' ').length*2;$('eps').innerHTML=ES.slice(0,n).map(e=>`<a class="card" href="${esc(sU(e.url))}" target="_blank" rel="noopener">${thumb(e,'wd')}<div class="t">${esc(e.number)}: ${esc(e.guest)}</div><div class="s">Hosted by ${esc(e.host)} · ${fmt(e.published_at)}</div></a>`).join('')};drawEps();window.addEventListener('resize',drawEps);
 msgs.push(`Sessions: ${E.length} episodes, newest #${h?h.number:'none'}, data generated ${s.generated_at}`)}
 catch(e){msgs.push('Sessions ERROR '+e.message)}
 try{const r=await j('data/releases.json');let H=[];try{H=(await j('data/hidden.json')).hidden_track_ids||[]}catch(e){}let O={};try{O=(await j('data/overrides.json')).overrides||{}}catch(e){}r.releases=r.releases.filter(x=>!H.some(h=>(x.songshare_url||'').endsWith('/'+h))&&!/\([A-Z]{3,6}\d{2,4}\)/.test(x.title));r.releases.forEach(x=>{const k=(x.songshare_url||'').split('/').pop();if(O[k])Object.assign(x,O[k])});R=r.releases.slice().sort((a,b)=>b.release_date.localeCompare(a.release_date));drawRels();window.addEventListener('resize',drawRels);msgs.push(`Releases: ${R.length}, newest ${R[0]?R[0].title:'none'}, data generated ${r.generated_at}`)}
@@ -96,12 +96,12 @@ try{ST=await j('data/store.json')}catch(e){}
 ($('status')||{}).textContent='Test build · '+msgs.join(' · ');buildCar()})();
 document.body.dataset.h='D';
 let cur=0,tm,N=0;
-function slideEp(h,k){return `<div class="sl"><div class="bg" style="background-image:url('${esc(h.thumbnail_url)}')"></div><div class="in"><a class="m" href="${h.url}" target="_blank" rel="noopener">${thumb(h,'wd')}</a><div class="x"><div class="tag">${k}</div><h1>Enhanced Sessions ${h.number} with ${esc(h.guest)}</h1><p>Hosted by ${esc(h.host)} · ${fmt(h.published_at)}</p><a class="btn" href="${h.url}" target="_blank" rel="noopener">Watch now</a></div></div></div>`}
-function slideRel(r,k){const u=r.songshare_url||r.spotify_url||'#';const ep=r.release_type&&r.release_type!=='Single';return `<div class="sl rel"><div class="bg" style="background-image:url('${esc(r.cover_url||'')}')"></div><div class="in"><a class="m" href="${esc(u)}" target="_blank" rel="noopener">${r.cover_url?`<img src="${esc(r.cover_url)}" alt="${esc(r.title)}">`:`<div class="ph">COVER ART</div>`}</a><div class="x"><div class="tag">${k}</div><h1>${esc(r.title)}</h1><p>${esc(r.artists)}<br>${esc(r.label)} · ${fmt(r.release_date)}</p><a class="btn" href="${esc(u)}" target="_blank" rel="noopener">Listen now</a></div></div></div>`}
+function slideEp(h,k){return `<div class="sl"><div class="bg" style="background-image:url('${esc(h.thumbnail_url)}')"></div><div class="in"><a class="m" href="${esc(sU(h.url))}" target="_blank" rel="noopener">${thumb(h,'wd')}</a><div class="x"><div class="tag">${k}</div><h1>Enhanced Sessions ${h.number} with ${esc(h.guest)}</h1><p>Hosted by ${esc(h.host)} · ${fmt(h.published_at)}</p><a class="btn" href="${esc(sU(h.url))}" target="_blank" rel="noopener">Watch now</a></div></div></div>`}
+function slideRel(r,k){const u=r.songshare_url||r.spotify_url||'#';const ep=r.release_type&&r.release_type!=='Single';return `<div class="sl rel"><div class="bg" style="background-image:url('${esc(r.cover_url||'')}')"></div><div class="in"><a class="m" href="${esc(sU(u))}" target="_blank" rel="noopener">${r.cover_url?`<img src="${esc(r.cover_url)}" alt="${esc(r.title)}">`:`<div class="ph">COVER ART</div>`}</a><div class="x"><div class="tag">${k}</div><h1>${esc(r.title)}</h1><p>${esc(r.artists)}<br>${esc(r.label)} · ${fmt(r.release_date)}</p><a class="btn" href="${esc(sU(u))}" target="_blank" rel="noopener">Listen now</a></div></div></div>`}
 function slideStore(){const P=(ST.products||[]).slice(0,3),su=ST.store_url||'https://store.enhancedmusic.com';
-const tiles=P.length?P.map(p=>`<a href="${esc(su)}" target="_blank" rel="noopener" class="pt"><img src="${esc(p.image_url)}" alt="${esc(p.title)}" onerror="this.remove()"><span>${esc(p.title)}</span><b>${esc(p.price)}</b></a>`).join(''):'';
+const tiles=P.length?P.map(p=>`<a href="${esc(sU(su))}" target="_blank" rel="noopener" class="pt"><img src="${esc(p.image_url)}" alt="${esc(p.title)}" onerror="this.remove()"><span>${esc(p.title)}</span><b>${esc(p.price)}</b></a>`).join(''):'';
 const bgi=P[0]&&P[0].image_url?P[0].image_url:'';
-return `<div class="sl"><div class="bg" style="background-image:url('${esc(bgi)}')"></div><div class="in">${tiles?`<div class="m"><div class="tiles">${tiles}</div></div>`:''}<div class="x"><div class="tag">Store</div><h1>Limited edition vinyl</h1><p>The latest vinyl pressings from Enhanced and Colorize.</p><a class="btn" href="${esc(su)}" target="_blank" rel="noopener">Shop the store</a></div></div></div>`}
+return `<div class="sl"><div class="bg" style="background-image:url('${esc(bgi)}')"></div><div class="in">${tiles?`<div class="m"><div class="tiles">${tiles}</div></div>`:''}<div class="x"><div class="tag">Store</div><h1>Limited edition vinyl</h1><p>The latest vinyl pressings from Enhanced and Colorize.</p><a class="btn" href="${esc(sU(su))}" target="_blank" rel="noopener">Shop the store</a></div></div></div>`}
 function buildCar(){const out=[];
 out.push(slideStore());
 if(ES[0])out.push(slideEp(ES[0],'Latest Enhanced Sessions'));
