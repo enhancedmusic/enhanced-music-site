@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T00:39:24+00:00",
- "today": "2026-12-01",
+ "generated_at": "2026-12-02T00:41:55+00:00",
+ "today": "2026-12-02",
  "labels": [
   "Enhanced Recordings",
   "Enhanced Progressive",
@@ -9,6 +9,24 @@
   "Shapes Of Solitude"
  ],
  "releases": [
+  {
+   "label": "Enhanced Chill",
+   "title": "Foreglow / Somnescent",
+   "artists": "Blugazer",
+   "release_type": "EP",
+   "release_date": "2026-12-02",
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b27368be1ceb806695a584f2d9a9",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27368be1ceb806695a584f2d9a9",
+   "spotify_url": null,
+   "songstats_url": "https://songstats.com/track/j2onfa41/somnescent",
+   "songshare_url": "https://songshare.com/track/j2onfa41",
+   "track_count": 2,
+   "album_id": "pbiqs6wm",
+   "track_ids": [
+    "j2onfa41",
+    "g7kvsfei"
+   ]
+  },
   {
    "label": "Enhanced Progressive",
    "title": "Enhanced Progressive pres. Signals 001",
@@ -74,7 +92,7 @@
    "songstats_url": "https://songstats.com/track/0hfj7bal/pralaya",
    "songshare_url": "https://songshare.com/track/0hfj7bal",
    "track_count": 1,
-   "album_id": "wnteoiv7",
+   "album_id": null,
    "track_ids": [
     "0hfj7bal"
    ]
@@ -289,7 +307,7 @@
    "songstats_url": "https://songstats.com/track/8fjul9nc/held-by-nothingness",
    "songshare_url": "https://songshare.com/track/8fjul9nc",
    "track_count": 1,
-   "album_id": "gsaxi84d",
+   "album_id": null,
    "track_ids": [
     "8fjul9nc"
    ]
@@ -368,7 +386,7 @@
    "songstats_url": "https://songstats.com/track/zfbda361/the-softest-somewhere",
    "songshare_url": "https://songshare.com/track/zfbda361",
    "track_count": 1,
-   "album_id": "9j8wxq3f",
+   "album_id": null,
    "track_ids": [
     "zfbda361"
    ]
@@ -769,7 +787,7 @@
    "songstats_url": "https://songstats.com/track/57gyq3ve/orbiting-rem",
    "songshare_url": "https://songshare.com/track/57gyq3ve",
    "track_count": 1,
-   "album_id": "648rbv21",
+   "album_id": null,
    "track_ids": [
     "57gyq3ve"
    ]
@@ -1165,23 +1183,6 @@
    "album_id": null,
    "track_ids": [
     "9a6w5jty"
-   ]
-  },
-  {
-   "label": "Colorize",
-   "title": "Purple Whisper",
-   "artists": "Heard Right & Anfulage",
-   "release_type": "Single",
-   "release_date": "2026-09-18",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273bb9f8e68a4bbd7bb68c9b0d2",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273bb9f8e68a4bbd7bb68c9b0d2",
-   "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/scn9xwoe/purple-whisper",
-   "songshare_url": "https://songshare.com/track/scn9xwoe",
-   "track_count": 1,
-   "album_id": null,
-   "track_ids": [
-    "scn9xwoe"
    ]
   },
   {
@@ -1596,7 +1597,7 @@
   },
   {
    "label": "Shapes Of Solitude",
-   "title": "Lightforms",
+   "title": "Lightforms / Subtle Gravity",
    "artists": "stillgrove",
    "release_type": "EP",
    "release_date": "2026-08-19",
@@ -1606,7 +1607,7 @@
    "songstats_url": "https://songstats.com/track/3vx7y10o/lightforms",
    "songshare_url": "https://songshare.com/track/3vx7y10o",
    "track_count": 2,
-   "album_id": null,
+   "album_id": "g4fyrn6x",
    "track_ids": [
     "3vx7y10o",
     "cwyu8oij"
@@ -2481,7 +2482,7 @@
   },
   {
    "label": "Shapes Of Solitude",
-   "title": "Soma Drift",
+   "title": "Soma Drift / Silent Offering",
    "artists": "stillgrove",
    "release_type": "EP",
    "release_date": "2026-05-13",
@@ -2491,7 +2492,7 @@
    "songstats_url": "https://songstats.com/track/1vx60wiy/soma-drift",
    "songshare_url": "https://songshare.com/track/1vx60wiy",
    "track_count": 2,
-   "album_id": null,
+   "album_id": "mxsi7b1a",
    "track_ids": [
     "1vx60wiy",
     "sorbwh92"
@@ -2685,23 +2686,6 @@
    ]
   },
   {
-   "label": "Enhanced Chill",
-   "title": "Over Me",
-   "artists": "Cloudcage & Ophanim",
-   "release_type": "Single",
-   "release_date": "2026-04-15",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273c5bde0553b8f1d501409ef56",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273c5bde0553b8f1d501409ef56",
-   "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/x25zgifk/over-me",
-   "songshare_url": "https://songshare.com/track/x25zgifk",
-   "track_count": 1,
-   "album_id": null,
-   "track_ids": [
-    "x25zgifk"
-   ]
-  },
-  {
    "label": "Enhanced Progressive",
    "title": "Beyond The Light",
    "artists": "Farius & Parallels",
@@ -2822,7 +2806,7 @@
   },
   {
    "label": "Shapes Of Solitude",
-   "title": "An Open Window",
+   "title": "An Open Window / BINAURA",
    "artists": "PRAANA SHAKTI",
    "release_type": "EP",
    "release_date": "2026-01-07",
@@ -2832,7 +2816,7 @@
    "songstats_url": "https://songstats.com/track/uzxvo03f/an-open-window",
    "songshare_url": "https://songshare.com/track/uzxvo03f",
    "track_count": 2,
-   "album_id": null,
+   "album_id": "xkuefhlg",
    "track_ids": [
     "uzxvo03f",
     "n8slbcho"
@@ -2874,7 +2858,7 @@
   },
   {
    "label": "Shapes Of Solitude",
-   "title": "Eternally Generative",
+   "title": "Eternally Generative / Soundarya Lahiri",
    "artists": "Maitreya",
    "release_type": "EP",
    "release_date": "2025-12-03",
@@ -2884,7 +2868,7 @@
    "songstats_url": "https://songstats.com/track/k348mova/eternally-generative",
    "songshare_url": "https://songshare.com/track/k348mova",
    "track_count": 2,
-   "album_id": null,
+   "album_id": "j1n4cqwz",
    "track_ids": [
     "k348mova",
     "sg9ik7ou"
@@ -2892,7 +2876,7 @@
   },
   {
    "label": "Shapes Of Solitude",
-   "title": "Where the Light First Speaks",
+   "title": "Between Silence and Sky",
    "artists": "Lotus Moon",
    "release_type": "Album",
    "release_date": "2025-11-19",
@@ -2902,7 +2886,7 @@
    "songstats_url": "https://songstats.com/track/cexp17r9/where-the-light-first-speaks",
    "songshare_url": "https://songshare.com/track/cexp17r9",
    "track_count": 10,
-   "album_id": null,
+   "album_id": "r2ye8cad",
    "track_ids": [
     "cexp17r9",
     "kz6htvsc",
@@ -2928,7 +2912,7 @@
    "songstats_url": "https://songstats.com/track/tgde9l6y/amor-infinitudes",
    "songshare_url": "https://songshare.com/track/tgde9l6y",
    "track_count": 2,
-   "album_id": null,
+   "album_id": "d2pwng86",
    "track_ids": [
     "tgde9l6y",
     "746vmhzl"
@@ -2936,7 +2920,7 @@
   },
   {
    "label": "Shapes Of Solitude",
-   "title": "Moonspell",
+   "title": "Fabled Frequencies",
    "artists": "Dreamlapse Dimensions",
    "release_type": "Album",
    "release_date": "2025-10-15",
@@ -2946,7 +2930,7 @@
    "songstats_url": "https://songstats.com/track/i9bwq5v1/moonspell",
    "songshare_url": "https://songshare.com/track/i9bwq5v1",
    "track_count": 9,
-   "album_id": null,
+   "album_id": "dg92rqme",
    "track_ids": [
     "i9bwq5v1",
     "bux01hep",
@@ -3046,7 +3030,7 @@
   },
   {
    "label": "Shapes Of Solitude",
-   "title": "Moon Ritual",
+   "title": "Ritual Phases",
    "artists": "Dreamlapse Dimensions",
    "release_type": "EP",
    "release_date": "2025-07-16",
@@ -3056,7 +3040,7 @@
    "songstats_url": "https://songstats.com/track/g31tmd8q/new-moon-ritual",
    "songshare_url": "https://songshare.com/track/g31tmd8q",
    "track_count": 6,
-   "album_id": null,
+   "album_id": "yxqieb3v",
    "track_ids": [
     "g31tmd8q",
     "7z1vxk0b",
@@ -3102,7 +3086,7 @@
   },
   {
    "label": "Shapes Of Solitude",
-   "title": "My Body Is Aligned 174Hz",
+   "title": "Solfeggio Frequency Music, Vol. 1",
    "artists": "Hohm & inHarmony Media",
    "release_type": "Album",
    "release_date": "2025-06-04",
@@ -3112,7 +3096,7 @@
    "songstats_url": "https://songstats.com/track/8dgn59ab/my-body-is-aligned-174hz",
    "songshare_url": "https://songshare.com/track/8dgn59ab",
    "track_count": 10,
-   "album_id": null,
+   "album_id": "odlqmwk0",
    "track_ids": [
     "8dgn59ab",
     "rydvzkg4",
@@ -3169,7 +3153,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b273e9f6d42498ec70f3f034f320",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273e9f6d42498ec70f3f034f320",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/kep7noig",
+   "songstats_url": "https://songstats.com/track/kep7noig/selenos",
    "songshare_url": "https://songshare.com/track/kep7noig",
    "track_count": 1,
    "album_id": null,
@@ -3186,7 +3170,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b273fe9d2a3ee14f9dafa36fec6b",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273fe9d2a3ee14f9dafa36fec6b",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/85q1o6gl",
+   "songstats_url": "https://songstats.com/track/85q1o6gl/liminal-fountain",
    "songshare_url": "https://songshare.com/track/85q1o6gl",
    "track_count": 1,
    "album_id": null,
@@ -3203,7 +3187,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b273bacac4be2c99ca631cf4c144",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273bacac4be2c99ca631cf4c144",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/230gynja",
+   "songstats_url": "https://songstats.com/track/230gynja/resonance",
    "songshare_url": "https://songshare.com/track/230gynja",
    "track_count": 1,
    "album_id": null,
@@ -3220,7 +3204,7 @@
    "cover_url": "https://i.scdn.co/image/ab67616d0000b2731d5c057d0181baddffc99f29",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2731d5c057d0181baddffc99f29",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/4wfe97qy",
+   "songstats_url": "https://songstats.com/track/4wfe97qy/fontanelle",
    "songshare_url": "https://songshare.com/track/4wfe97qy",
    "track_count": 1,
    "album_id": null,
@@ -3234,10 +3218,10 @@
    "artists": "PRAKASHA",
    "release_type": "Single",
    "release_date": "2025-03-19",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b27396dcafc079fdc06f3844a4ec",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27396dcafc079fdc06f3844a4ec",
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2737f6334699394e08b5852b9b2",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2737f6334699394e08b5852b9b2",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/chi0tz4y",
+   "songstats_url": "https://songstats.com/track/chi0tz4y/interpretations",
    "songshare_url": "https://songshare.com/track/chi0tz4y",
    "track_count": 1,
    "album_id": null,
@@ -3251,10 +3235,10 @@
    "artists": "PRAANA SHAKTI",
    "release_type": "Single",
    "release_date": "2025-03-12",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273592aa4343ae8ee6fd27fc0fe",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273592aa4343ae8ee6fd27fc0fe",
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273bf601f3525b8a1710caf909e",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273bf601f3525b8a1710caf909e",
    "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/cw8y9hz3",
+   "songstats_url": "https://songstats.com/track/cw8y9hz3/thousand-points-of-light",
    "songshare_url": "https://songshare.com/track/cw8y9hz3",
    "track_count": 1,
    "album_id": null,
