@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T00:43:03+00:00",
+ "generated_at": "2026-12-04T06:41:35+00:00",
  "today": "2026-12-04",
  "labels": [
   "Enhanced Recordings",
@@ -9,6 +9,40 @@
   "Shapes Of Solitude"
  ],
  "releases": [
+  {
+   "label": "Enhanced Progressive",
+   "title": "Capture Me",
+   "artists": "Kalou & Lynsey Moore",
+   "release_type": "Single",
+   "release_date": "2026-12-04",
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b27362acf8ba2a9270ed3ce58916",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27362acf8ba2a9270ed3ce58916",
+   "spotify_url": null,
+   "songstats_url": "https://songstats.com/track/6a7lmvyw/capture-me",
+   "songshare_url": "https://songshare.com/track/6a7lmvyw",
+   "track_count": 1,
+   "album_id": null,
+   "track_ids": [
+    "6a7lmvyw"
+   ]
+  },
+  {
+   "label": "Colorize",
+   "title": "Somewhere Deep In My Heart",
+   "artists": "M.O.S.",
+   "release_type": "Single",
+   "release_date": "2026-12-04",
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273b239b566ce78bd450f9003c7",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273b239b566ce78bd450f9003c7",
+   "spotify_url": null,
+   "songstats_url": "https://songstats.com/track/pn0yajx6/somewhere-deep-in-my-heart",
+   "songshare_url": "https://songshare.com/track/pn0yajx6",
+   "track_count": 1,
+   "album_id": null,
+   "track_ids": [
+    "pn0yajx6"
+   ]
+  },
   {
    "label": "Enhanced Chill",
    "title": "Foreglow / Somnescent",
@@ -786,27 +820,11 @@
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/8lw0q9gd/waves-of-beauty",
    "songshare_url": "https://songshare.com/track/8lw0q9gd",
-   "track_count": 2,
+   "track_count": 3,
    "album_id": "vcq1xfld",
    "track_ids": [
     "8lw0q9gd",
-    "c1fsa9x8"
-   ]
-  },
-  {
-   "label": "Shapes Of Solitude",
-   "title": "Orbiting REM",
-   "artists": "PRAANA SHAKTI",
-   "release_type": "Single",
-   "release_date": "2026-10-09",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2732e6c4ac2f589b205d3ef0eec",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2732e6c4ac2f589b205d3ef0eec",
-   "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/57gyq3ve/orbiting-rem",
-   "songshare_url": "https://songshare.com/track/57gyq3ve",
-   "track_count": 1,
-   "album_id": null,
-   "track_ids": [
+    "c1fsa9x8",
     "57gyq3ve"
    ]
   },
@@ -2108,69 +2126,21 @@
   },
   {
    "label": "Enhanced Recordings",
-   "title": "Sacrifice - Lonely in the Rain Remix",
-   "artists": "Audien, Lonely in the Rain & Sam Harper",
-   "release_type": "Single",
-   "release_date": "2026-06-23",
+   "title": "Sacrifice (Remixes)",
+   "artists": "Audien & Sam Harper",
+   "release_type": "EP",
+   "release_date": "2026-06-24",
    "cover_url": "https://i.scdn.co/image/ab67616d0000b273c38c945377c654d771c8b969",
    "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273c38c945377c654d771c8b969",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/u9pg85on/sacrifice-lonely-in-the-rain-remix",
    "songshare_url": "https://songshare.com/track/u9pg85on",
-   "track_count": 1,
-   "album_id": null,
+   "track_count": 4,
+   "album_id": "f2k4oqm7",
    "track_ids": [
-    "u9pg85on"
-   ]
-  },
-  {
-   "label": "Enhanced Recordings",
-   "title": "Sacrifice - Emrys Remix",
-   "artists": "Emrys, Audien & Sam Harper",
-   "release_type": "Single",
-   "release_date": "2026-06-23",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273b88bfdc696efcfbf9d94e2b5",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273b88bfdc696efcfbf9d94e2b5",
-   "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/6edac98q/sacrifice-emrys-remix",
-   "songshare_url": "https://songshare.com/track/6edac98q",
-   "track_count": 1,
-   "album_id": null,
-   "track_ids": [
-    "6edac98q"
-   ]
-  },
-  {
-   "label": "Enhanced Recordings",
-   "title": "Sacrifice - Matrix & Futurebound Remix",
-   "artists": "Futurebound, Matrix, Audien & Sam Harper",
-   "release_type": "Single",
-   "release_date": "2026-06-23",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273360fe282a9c39f5e1d5f1e30",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273360fe282a9c39f5e1d5f1e30",
-   "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/0d9gu5o3/sacrifice-matrix-futurebound-remix",
-   "songshare_url": "https://songshare.com/track/0d9gu5o3",
-   "track_count": 1,
-   "album_id": null,
-   "track_ids": [
-    "0d9gu5o3"
-   ]
-  },
-  {
-   "label": "Enhanced Recordings",
-   "title": "Sacrifice - Lindsey Stirling Remix",
-   "artists": "Lindsey Stirling, Audien & Sam Harper",
-   "release_type": "Single",
-   "release_date": "2026-06-23",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2734617407e76224a20523a687c",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2734617407e76224a20523a687c",
-   "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/q0s84tun/sacrifice-lindsey-stirling-remix",
-   "songshare_url": "https://songshare.com/track/q0s84tun",
-   "track_count": 1,
-   "album_id": null,
-   "track_ids": [
+    "u9pg85on",
+    "6edac98q",
+    "0d9gu5o3",
     "q0s84tun"
    ]
   },
