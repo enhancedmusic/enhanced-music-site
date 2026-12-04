@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T06:41:35+00:00",
+ "generated_at": "2026-12-04T12:41:03+00:00",
  "today": "2026-12-04",
  "labels": [
   "Enhanced Recordings",
@@ -9,6 +9,24 @@
   "Shapes Of Solitude"
  ],
  "releases": [
+  {
+   "label": "Enhanced Recordings",
+   "title": "Heavenbound (Remixes)",
+   "artists": "Tritonal & RYVM",
+   "release_type": "EP",
+   "release_date": "2026-12-04",
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2734ccb7f4bed4fe0528899eaa0",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2734ccb7f4bed4fe0528899eaa0",
+   "spotify_url": null,
+   "songstats_url": "https://songstats.com/track/0rpc1g9u/heavenbound-temazkal-remix",
+   "songshare_url": "https://songshare.com/track/0rpc1g9u",
+   "track_count": 2,
+   "album_id": "9bjgvs5y",
+   "track_ids": [
+    "0rpc1g9u",
+    "unr59qic"
+   ]
+  },
   {
    "label": "Enhanced Progressive",
    "title": "Capture Me",
@@ -3214,6 +3232,24 @@
    "album_id": null,
    "track_ids": [
     "cw8y9hz3"
+   ]
+  },
+  {
+   "label": "Shapes Of Solitude",
+   "title": "ABIA Tune / ABIA Tune (Departure Version)",
+   "artists": "Feathervane",
+   "release_type": "EP",
+   "release_date": "2025-02-26",
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273a6afc3f4e6df34a9cae0bc7e",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273a6afc3f4e6df34a9cae0bc7e",
+   "spotify_url": null,
+   "songstats_url": "https://songstats.com/track/83nj2061/abia-tune-departure-version",
+   "songshare_url": "https://songshare.com/track/83nj2061",
+   "track_count": 2,
+   "album_id": "lk52cqbm",
+   "track_ids": [
+    "83nj2061",
+    "iajkecd4"
    ]
   }
  ]
