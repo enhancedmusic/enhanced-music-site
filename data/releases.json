@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T06:38:39+00:00",
- "today": "2026-12-03",
+ "generated_at": "2026-12-04T00:43:03+00:00",
+ "today": "2026-12-04",
  "labels": [
   "Enhanced Recordings",
   "Enhanced Progressive",
@@ -605,7 +605,7 @@
   {
    "label": "Enhanced Chill",
    "title": "Indigo Garden / Calendula",
-   "artists": "Moon Kyoo & cypress",
+   "artists": "cypress & Moon Kyoo",
    "release_type": "EP",
    "release_date": "2026-10-21",
    "cover_url": "https://i.scdn.co/image/ab67616d0000b273901d86878e4e54f13afb9c9a",
@@ -777,23 +777,6 @@
   },
   {
    "label": "Shapes Of Solitude",
-   "title": "Orbiting REM",
-   "artists": "PRAANA SHAKTI",
-   "release_type": "Single",
-   "release_date": "2026-10-09",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2732e6c4ac2f589b205d3ef0eec",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2732e6c4ac2f589b205d3ef0eec",
-   "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/57gyq3ve/orbiting-rem",
-   "songshare_url": "https://songshare.com/track/57gyq3ve",
-   "track_count": 1,
-   "album_id": null,
-   "track_ids": [
-    "57gyq3ve"
-   ]
-  },
-  {
-   "label": "Shapes Of Solitude",
    "title": "Waves Of Beauty / The Absolute",
    "artists": "PRAANA SHAKTI",
    "release_type": "EP",
@@ -808,6 +791,23 @@
    "track_ids": [
     "8lw0q9gd",
     "c1fsa9x8"
+   ]
+  },
+  {
+   "label": "Shapes Of Solitude",
+   "title": "Orbiting REM",
+   "artists": "PRAANA SHAKTI",
+   "release_type": "Single",
+   "release_date": "2026-10-09",
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2732e6c4ac2f589b205d3ef0eec",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2732e6c4ac2f589b205d3ef0eec",
+   "spotify_url": null,
+   "songstats_url": "https://songstats.com/track/57gyq3ve/orbiting-rem",
+   "songshare_url": "https://songshare.com/track/57gyq3ve",
+   "track_count": 1,
+   "album_id": null,
+   "track_ids": [
+    "57gyq3ve"
    ]
   },
   {
