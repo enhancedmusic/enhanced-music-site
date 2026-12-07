@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T00:41:48+00:00",
- "today": "2026-12-06",
+ "generated_at": "2026-12-07T00:43:15+00:00",
+ "today": "2026-12-07",
  "labels": [
   "Enhanced Recordings",
   "Enhanced Progressive",
@@ -85,8 +85,8 @@
    "artists": "Various Artists",
    "release_type": "EP",
    "release_date": "2026-11-27",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b27330a46438f00a5f31e8aac478",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27330a46438f00a5f31e8aac478",
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2730a4ff09138c8daea269b80b5",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2730a4ff09138c8daea269b80b5",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/eabndzix/never-give-up",
    "songshare_url": "https://songshare.com/track/eabndzix",
@@ -155,8 +155,8 @@
    "artists": "anamē",
    "release_type": "Album",
    "release_date": "2026-11-20",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273e30178da0e2bce1f450fdf4e",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273e30178da0e2bce1f450fdf4e",
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273b70e8212d294ed43dc754335",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273b70e8212d294ed43dc754335",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/l4gubqef/true",
    "songshare_url": "https://songshare.com/track/l4gubqef",
@@ -2126,23 +2126,6 @@
    ]
   },
   {
-   "label": "Enhanced Chill",
-   "title": "Meant To Be",
-   "artists": "miksklim, Duce & sunsett.",
-   "release_type": "Single",
-   "release_date": "2026-06-24",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2735bd8f985ae007ebe9ef3596d",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2735bd8f985ae007ebe9ef3596d",
-   "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/w21lp97e/meant-to-be",
-   "songshare_url": "https://songshare.com/track/w21lp97e",
-   "track_count": 1,
-   "album_id": null,
-   "track_ids": [
-    "w21lp97e"
-   ]
-  },
-  {
    "label": "Enhanced Recordings",
    "title": "Sacrifice (Remixes)",
    "artists": "Audien & Sam Harper",
@@ -2160,6 +2143,23 @@
     "6edac98q",
     "0d9gu5o3",
     "q0s84tun"
+   ]
+  },
+  {
+   "label": "Enhanced Chill",
+   "title": "Meant To Be",
+   "artists": "miksklim, Duce & sunsett.",
+   "release_type": "Single",
+   "release_date": "2026-06-24",
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2735bd8f985ae007ebe9ef3596d",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2735bd8f985ae007ebe9ef3596d",
+   "spotify_url": null,
+   "songstats_url": "https://songstats.com/track/w21lp97e/meant-to-be",
+   "songshare_url": "https://songshare.com/track/w21lp97e",
+   "track_count": 1,
+   "album_id": null,
+   "track_ids": [
+    "w21lp97e"
    ]
   },
   {
