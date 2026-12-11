@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T01:00:00+00:00",
- "today": "2026-12-10",
+ "generated_at": "2026-12-11T00:40:59+00:00",
+ "today": "2026-12-11",
  "labels": [
   "Enhanced Recordings",
   "Enhanced Progressive",
@@ -9,6 +9,23 @@
   "Shapes Of Solitude"
  ],
  "releases": [
+  {
+   "label": "Colorize",
+   "title": "Hand I Could Hold / Where The Pages Lead",
+   "artists": "Rowland Giles & Ophanim",
+   "release_type": "Single",
+   "release_date": "2026-12-11",
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2735aa944f884011eff58f1b60b",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2735aa944f884011eff58f1b60b",
+   "spotify_url": null,
+   "songstats_url": "https://songstats.com/track/vy7fihjk/hand-i-could-hold",
+   "songshare_url": "https://songshare.com/track/vy7fihjk",
+   "track_count": 1,
+   "album_id": "a639lfdt",
+   "track_ids": [
+    "vy7fihjk"
+   ]
+  },
   {
    "label": "Enhanced Chill",
    "title": "Start Over",
@@ -864,6 +881,23 @@
   },
   {
    "label": "Shapes Of Solitude",
+   "title": "Orbiting REM",
+   "artists": "PRAANA SHAKTI",
+   "release_type": "Single",
+   "release_date": "2026-10-09",
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2732e6c4ac2f589b205d3ef0eec",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2732e6c4ac2f589b205d3ef0eec",
+   "spotify_url": null,
+   "songstats_url": "https://songstats.com/track/57gyq3ve/orbiting-rem",
+   "songshare_url": "https://songshare.com/track/57gyq3ve",
+   "track_count": 1,
+   "album_id": null,
+   "track_ids": [
+    "57gyq3ve"
+   ]
+  },
+  {
+   "label": "Shapes Of Solitude",
    "title": "Waves Of Beauty / The Absolute",
    "artists": "PRAANA SHAKTI",
    "release_type": "EP",
@@ -873,12 +907,11 @@
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/8lw0q9gd/waves-of-beauty",
    "songshare_url": "https://songshare.com/track/8lw0q9gd",
-   "track_count": 3,
+   "track_count": 2,
    "album_id": "vcq1xfld",
    "track_ids": [
     "8lw0q9gd",
-    "c1fsa9x8",
-    "57gyq3ve"
+    "c1fsa9x8"
    ]
   },
   {
@@ -1019,7 +1052,7 @@
    "songstats_url": "https://songstats.com/track/yk0egbo3/13th-density-avyakta",
    "songshare_url": "https://songshare.com/track/yk0egbo3",
    "track_count": 2,
-   "album_id": "arv52zbi",
+   "album_id": null,
    "track_ids": [
     "yk0egbo3",
     "r84lzm73"
@@ -1071,7 +1104,7 @@
    "songstats_url": "https://songstats.com/track/qao5tbvx/layers-of-breath",
    "songshare_url": "https://songshare.com/track/qao5tbvx",
    "track_count": 2,
-   "album_id": "d8s6ark5",
+   "album_id": null,
    "track_ids": [
     "qao5tbvx",
     "850gwrla"
@@ -1678,7 +1711,7 @@
    "songstats_url": "https://songstats.com/track/3vx7y10o/lightforms",
    "songshare_url": "https://songshare.com/track/3vx7y10o",
    "track_count": 2,
-   "album_id": "g4fyrn6x",
+   "album_id": null,
    "track_ids": [
     "3vx7y10o",
     "cwyu8oij"
@@ -2515,7 +2548,7 @@
    "songstats_url": "https://songstats.com/track/1vx60wiy/soma-drift",
    "songshare_url": "https://songshare.com/track/1vx60wiy",
    "track_count": 2,
-   "album_id": "mxsi7b1a",
+   "album_id": null,
    "track_ids": [
     "1vx60wiy",
     "sorbwh92"
@@ -2822,7 +2855,7 @@
    "songstats_url": "https://songstats.com/track/uzxvo03f/an-open-window",
    "songshare_url": "https://songshare.com/track/uzxvo03f",
    "track_count": 2,
-   "album_id": "xkuefhlg",
+   "album_id": null,
    "track_ids": [
     "uzxvo03f",
     "n8slbcho"
@@ -2874,7 +2907,7 @@
    "songstats_url": "https://songstats.com/track/k348mova/eternally-generative",
    "songshare_url": "https://songshare.com/track/k348mova",
    "track_count": 2,
-   "album_id": "j1n4cqwz",
+   "album_id": null,
    "track_ids": [
     "k348mova",
     "sg9ik7ou"
@@ -2892,7 +2925,7 @@
    "songstats_url": "https://songstats.com/track/cexp17r9/where-the-light-first-speaks",
    "songshare_url": "https://songshare.com/track/cexp17r9",
    "track_count": 10,
-   "album_id": "r2ye8cad",
+   "album_id": null,
    "track_ids": [
     "cexp17r9",
     "kz6htvsc",
@@ -2918,7 +2951,7 @@
    "songstats_url": "https://songstats.com/track/tgde9l6y/amor-infinitudes",
    "songshare_url": "https://songshare.com/track/tgde9l6y",
    "track_count": 2,
-   "album_id": "d2pwng86",
+   "album_id": null,
    "track_ids": [
     "tgde9l6y",
     "746vmhzl"
@@ -2936,7 +2969,7 @@
    "songstats_url": "https://songstats.com/track/i9bwq5v1/moonspell",
    "songshare_url": "https://songshare.com/track/i9bwq5v1",
    "track_count": 9,
-   "album_id": "dg92rqme",
+   "album_id": null,
    "track_ids": [
     "i9bwq5v1",
     "bux01hep",
@@ -3046,7 +3079,7 @@
    "songstats_url": "https://songstats.com/track/g31tmd8q/new-moon-ritual",
    "songshare_url": "https://songshare.com/track/g31tmd8q",
    "track_count": 6,
-   "album_id": "yxqieb3v",
+   "album_id": null,
    "track_ids": [
     "g31tmd8q",
     "7z1vxk0b",
@@ -3102,7 +3135,7 @@
    "songstats_url": "https://songstats.com/track/8dgn59ab/my-body-is-aligned-174hz",
    "songshare_url": "https://songshare.com/track/8dgn59ab",
    "track_count": 10,
-   "album_id": "odlqmwk0",
+   "album_id": null,
    "track_ids": [
     "8dgn59ab",
     "rydvzkg4",
@@ -3233,23 +3266,6 @@
    "album_id": null,
    "track_ids": [
     "chi0tz4y"
-   ]
-  },
-  {
-   "label": "Shapes Of Solitude",
-   "title": "Thousand Points Of Light",
-   "artists": "PRAANA SHAKTI",
-   "release_type": "Single",
-   "release_date": "2025-03-12",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273bf601f3525b8a1710caf909e",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273bf601f3525b8a1710caf909e",
-   "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/cw8y9hz3/thousand-points-of-light",
-   "songshare_url": "https://songshare.com/track/cw8y9hz3",
-   "track_count": 1,
-   "album_id": null,
-   "track_ids": [
-    "cw8y9hz3"
    ]
   }
  ]
