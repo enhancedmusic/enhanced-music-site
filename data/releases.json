@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T00:40:59+00:00",
+ "generated_at": "2026-12-11T06:38:36+00:00",
  "today": "2026-12-11",
  "labels": [
   "Enhanced Recordings",
@@ -9,6 +9,41 @@
   "Shapes Of Solitude"
  ],
  "releases": [
+  {
+   "label": "Enhanced Recordings",
+   "title": "Want U",
+   "artists": "Lørean",
+   "release_type": "Single",
+   "release_date": "2026-12-11",
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b27309e5ffb93483e0e9b24300ad",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27309e5ffb93483e0e9b24300ad",
+   "spotify_url": null,
+   "songstats_url": "https://songstats.com/track/0m1zxvrf/want-u",
+   "songshare_url": "https://songshare.com/track/0m1zxvrf",
+   "track_count": 1,
+   "album_id": "fi1wxpb3",
+   "track_ids": [
+    "0m1zxvrf"
+   ]
+  },
+  {
+   "label": "Enhanced Progressive",
+   "title": "Age Of Trance / Drum Euphoria",
+   "artists": "No Phones Allowed",
+   "release_type": "EP",
+   "release_date": "2026-12-11",
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2733cb7c6d967881dc44813a460",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2733cb7c6d967881dc44813a460",
+   "spotify_url": null,
+   "songstats_url": "https://songstats.com/track/c10i9u87/drum-euphoria",
+   "songshare_url": "https://songshare.com/track/c10i9u87",
+   "track_count": 2,
+   "album_id": "pi59dhso",
+   "track_ids": [
+    "c10i9u87",
+    "st3ycq0h"
+   ]
+  },
   {
    "label": "Colorize",
    "title": "Hand I Could Hold / Where The Pages Lead",
