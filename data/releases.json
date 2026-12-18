@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T12:39:46+00:00",
- "today": "2026-12-17",
+ "generated_at": "2026-12-18T00:44:53+00:00",
+ "today": "2026-12-18",
  "labels": [
   "Enhanced Recordings",
   "Enhanced Progressive",
@@ -15,16 +15,16 @@
    "artists": "Lørean",
    "release_type": "Single",
    "release_date": "2026-12-11",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b27309e5ffb93483e0e9b24300ad",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27309e5ffb93483e0e9b24300ad",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/0m1zxvrf/want-u",
-   "songshare_url": "https://songshare.com/track/0m1zxvrf",
    "track_count": 1,
-   "album_id": "fi1wxpb3",
+   "album_id": null,
    "track_ids": [
     "0m1zxvrf"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b27309e5ffb93483e0e9b24300ad",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27309e5ffb93483e0e9b24300ad",
+   "songshare_url": "https://songshare.com/track/0m1zxvrf"
   },
   {
    "label": "Enhanced Progressive",
@@ -32,17 +32,17 @@
    "artists": "No Phones Allowed",
    "release_type": "EP",
    "release_date": "2026-12-11",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2733cb7c6d967881dc44813a460",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2733cb7c6d967881dc44813a460",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/c10i9u87/drum-euphoria",
-   "songshare_url": "https://songshare.com/track/c10i9u87",
    "track_count": 2,
    "album_id": "pi59dhso",
    "track_ids": [
     "c10i9u87",
     "st3ycq0h"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2733cb7c6d967881dc44813a460",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2733cb7c6d967881dc44813a460",
+   "songshare_url": "https://songshare.com/track/c10i9u87"
   },
   {
    "label": "Colorize",
@@ -50,16 +50,16 @@
    "artists": "Rowland Giles & Ophanim",
    "release_type": "Single",
    "release_date": "2026-12-11",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2735aa944f884011eff58f1b60b",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2735aa944f884011eff58f1b60b",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/hugc2sx0/hand-i-could-hold",
-   "songshare_url": "https://songshare.com/track/hugc2sx0",
    "track_count": 1,
    "album_id": "a639lfdt",
    "track_ids": [
     "hugc2sx0"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2735aa944f884011eff58f1b60b",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2735aa944f884011eff58f1b60b",
+   "songshare_url": "https://songshare.com/track/hugc2sx0"
   },
   {
    "label": "Enhanced Chill",
@@ -67,16 +67,16 @@
    "artists": "TRE, Duce & Echo Romeo",
    "release_type": "Single",
    "release_date": "2026-12-09",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b27354a26a5cec97aadd22902fa2",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27354a26a5cec97aadd22902fa2",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/5s1myhdw/start-over",
-   "songshare_url": "https://songshare.com/track/5s1myhdw",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "5s1myhdw"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b27354a26a5cec97aadd22902fa2",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27354a26a5cec97aadd22902fa2",
+   "songshare_url": "https://songshare.com/track/5s1myhdw"
   },
   {
    "label": "Shapes Of Solitude",
@@ -84,17 +84,17 @@
    "artists": "Maitreya",
    "release_type": "EP",
    "release_date": "2026-12-09",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273edfef37986eddd7272736c2b",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273edfef37986eddd7272736c2b",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/sfzjarku/silent-helix",
-   "songshare_url": "https://songshare.com/track/sfzjarku",
    "track_count": 2,
    "album_id": null,
    "track_ids": [
     "sfzjarku",
     "r54tmn0u"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273edfef37986eddd7272736c2b",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273edfef37986eddd7272736c2b",
+   "songshare_url": "https://songshare.com/track/sfzjarku"
   },
   {
    "label": "Enhanced Recordings",
@@ -102,17 +102,17 @@
    "artists": "Tritonal & RYVM",
    "release_type": "EP",
    "release_date": "2026-12-04",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2734ccb7f4bed4fe0528899eaa0",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2734ccb7f4bed4fe0528899eaa0",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/0rpc1g9u/heavenbound-temazkal-remix",
-   "songshare_url": "https://songshare.com/track/0rpc1g9u",
    "track_count": 2,
    "album_id": "7zsmnjyi",
    "track_ids": [
     "0rpc1g9u",
     "unr59qic"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2734ccb7f4bed4fe0528899eaa0",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2734ccb7f4bed4fe0528899eaa0",
+   "songshare_url": "https://songshare.com/track/0rpc1g9u"
   },
   {
    "label": "Enhanced Progressive",
@@ -120,16 +120,16 @@
    "artists": "Kalou & Lynsey Moore",
    "release_type": "Single",
    "release_date": "2026-12-04",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b27362acf8ba2a9270ed3ce58916",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27362acf8ba2a9270ed3ce58916",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/6a7lmvyw/capture-me",
-   "songshare_url": "https://songshare.com/track/6a7lmvyw",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "6a7lmvyw"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b27362acf8ba2a9270ed3ce58916",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27362acf8ba2a9270ed3ce58916",
+   "songshare_url": "https://songshare.com/track/6a7lmvyw"
   },
   {
    "label": "Colorize",
@@ -137,16 +137,16 @@
    "artists": "M.O.S.",
    "release_type": "Single",
    "release_date": "2026-12-04",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273b239b566ce78bd450f9003c7",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273b239b566ce78bd450f9003c7",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/pn0yajx6/somewhere-deep-in-my-heart",
-   "songshare_url": "https://songshare.com/track/pn0yajx6",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "pn0yajx6"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273b239b566ce78bd450f9003c7",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273b239b566ce78bd450f9003c7",
+   "songshare_url": "https://songshare.com/track/pn0yajx6"
   },
   {
    "label": "Enhanced Chill",
@@ -154,17 +154,17 @@
    "artists": "Blugazer",
    "release_type": "EP",
    "release_date": "2026-12-02",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b27368be1ceb806695a584f2d9a9",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27368be1ceb806695a584f2d9a9",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/j2onfa41/somnescent",
-   "songshare_url": "https://songshare.com/track/j2onfa41",
    "track_count": 2,
    "album_id": "pbiqs6wm",
    "track_ids": [
     "j2onfa41",
     "g7kvsfei"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b27368be1ceb806695a584f2d9a9",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27368be1ceb806695a584f2d9a9",
+   "songshare_url": "https://songshare.com/track/j2onfa41"
   },
   {
    "label": "Enhanced Progressive",
@@ -172,18 +172,18 @@
    "artists": "Various Artists",
    "release_type": "EP",
    "release_date": "2026-11-27",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2730a4ff09138c8daea269b80b5",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2730a4ff09138c8daea269b80b5",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/eabndzix/never-give-up",
-   "songshare_url": "https://songshare.com/track/eabndzix",
    "track_count": 3,
    "album_id": "fb9a0j5n",
    "track_ids": [
     "eabndzix",
     "dnq9pu0v",
     "e2aog7ji"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2730a4ff09138c8daea269b80b5",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2730a4ff09138c8daea269b80b5",
+   "songshare_url": "https://songshare.com/track/eabndzix"
   },
   {
    "label": "Colorize",
@@ -191,16 +191,16 @@
    "artists": "L.GU. & JOSEFINA",
    "release_type": "Single",
    "release_date": "2026-11-27",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273450a3a98ef52e2915b3d876f",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273450a3a98ef52e2915b3d876f",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/twcdemg8/hide",
-   "songshare_url": "https://songshare.com/track/twcdemg8",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "twcdemg8"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273450a3a98ef52e2915b3d876f",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273450a3a98ef52e2915b3d876f",
+   "songshare_url": "https://songshare.com/track/twcdemg8"
   },
   {
    "label": "Colorize",
@@ -208,16 +208,16 @@
    "artists": "Guy Didden",
    "release_type": "Single",
    "release_date": "2026-11-25",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2733634fd53c1b73f085f293bdc",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2733634fd53c1b73f085f293bdc",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/e3nfhidg/make-believe",
-   "songshare_url": "https://songshare.com/track/e3nfhidg",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "e3nfhidg"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2733634fd53c1b73f085f293bdc",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2733634fd53c1b73f085f293bdc",
+   "songshare_url": "https://songshare.com/track/e3nfhidg"
   },
   {
    "label": "Shapes Of Solitude",
@@ -225,16 +225,16 @@
    "artists": "Subtle Current",
    "release_type": "Single",
    "release_date": "2026-11-25",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273447a41a38a89b5052ec2efda",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273447a41a38a89b5052ec2efda",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/0hfj7bal/pralaya",
-   "songshare_url": "https://songshare.com/track/0hfj7bal",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "0hfj7bal"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273447a41a38a89b5052ec2efda",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273447a41a38a89b5052ec2efda",
+   "songshare_url": "https://songshare.com/track/0hfj7bal"
   },
   {
    "label": "Enhanced Recordings",
@@ -242,23 +242,23 @@
    "artists": "anamē",
    "release_type": "Album",
    "release_date": "2026-11-20",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273b70e8212d294ed43dc754335",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273b70e8212d294ed43dc754335",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/l4gubqef/true",
-   "songshare_url": "https://songshare.com/track/l4gubqef",
    "track_count": 8,
    "album_id": "pgqtkdzm",
    "track_ids": [
     "l4gubqef",
+    "s6v4jyuh",
+    "2ax9lw30",
     "zkw6i72b",
     "sg3l7moi",
     "gzwauoxt",
     "ctj0l5u6",
-    "wprex4i2",
-    "2ax9lw30",
-    "s6v4jyuh"
-   ]
+    "wprex4i2"
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273b70e8212d294ed43dc754335",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273b70e8212d294ed43dc754335",
+   "songshare_url": "https://songshare.com/track/l4gubqef"
   },
   {
    "label": "Enhanced Progressive",
@@ -266,16 +266,16 @@
    "artists": "CIElll",
    "release_type": "Single",
    "release_date": "2026-11-20",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2737eedcdd3ef92e36df979bb07",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2737eedcdd3ef92e36df979bb07",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/dyf13e6g/thoughts-of-you",
-   "songshare_url": "https://songshare.com/track/dyf13e6g",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "dyf13e6g"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2737eedcdd3ef92e36df979bb07",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2737eedcdd3ef92e36df979bb07",
+   "songshare_url": "https://songshare.com/track/dyf13e6g"
   },
   {
    "label": "Colorize",
@@ -283,35 +283,35 @@
    "artists": "Hessian & ALLKNIGHT",
    "release_type": "Single",
    "release_date": "2026-11-20",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b27355b6878fe977c0d442428a4f",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27355b6878fe977c0d442428a4f",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/vq7n1jpt/nothing-less",
-   "songshare_url": "https://songshare.com/track/vq7n1jpt",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "vq7n1jpt"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b27355b6878fe977c0d442428a4f",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27355b6878fe977c0d442428a4f",
+   "songshare_url": "https://songshare.com/track/vq7n1jpt"
   },
   {
    "label": "Colorize",
    "title": "Insight Out (Remixes)",
    "artists": "PRAANA",
-   "release_type": "Album",
+   "release_type": "EP",
    "release_date": "2026-11-18",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b27325f05919a0dd1c6a0828a4fd",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27325f05919a0dd1c6a0828a4fd",
    "spotify_url": "https://open.spotify.com/album/1VFbpqVXyS1ixrQgRwjpAQ",
    "songstats_url": "https://songstats.com/track/py28bv7a/falling-off-klangsberg-remix",
-   "songshare_url": "https://songshare.com/track/py28bv7a",
-   "track_count": 7,
+   "track_count": 3,
    "album_id": "d31vawbs",
    "track_ids": [
     "py28bv7a",
     "xuwc8yr0",
     "zyi6wujg"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273fe6b3084164d6fa6aaf0bf8a",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273fe6b3084164d6fa6aaf0bf8a",
+   "songshare_url": "https://songshare.com/track/py28bv7a"
   },
   {
    "label": "Enhanced Chill",
@@ -319,16 +319,16 @@
    "artists": "blaank & nuuage",
    "release_type": "Single",
    "release_date": "2026-11-18",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2731b33a22a3a91572b3d15dab4",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2731b33a22a3a91572b3d15dab4",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/l7pkoxt6/another-life",
-   "songshare_url": "https://songshare.com/track/l7pkoxt6",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "l7pkoxt6"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2731b33a22a3a91572b3d15dab4",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2731b33a22a3a91572b3d15dab4",
+   "songshare_url": "https://songshare.com/track/l7pkoxt6"
   },
   {
    "label": "Shapes Of Solitude",
@@ -336,17 +336,17 @@
    "artists": "Night Sadhana",
    "release_type": "EP",
    "release_date": "2026-11-18",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273442e3e37edd32b1c4472db0d",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273442e3e37edd32b1c4472db0d",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/v7bxnt04/susupti-deep-wave",
-   "songshare_url": "https://songshare.com/track/v7bxnt04",
    "track_count": 2,
    "album_id": "yqnr38ae",
    "track_ids": [
     "v7bxnt04",
     "oadw3zx6"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273442e3e37edd32b1c4472db0d",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273442e3e37edd32b1c4472db0d",
+   "songshare_url": "https://songshare.com/track/v7bxnt04"
   },
   {
    "label": "Enhanced Recordings",
@@ -354,16 +354,16 @@
    "artists": "Leon Lour & Darla Jade",
    "release_type": "Single",
    "release_date": "2026-11-13",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2737935f4ddff61ec4c2a258863",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2737935f4ddff61ec4c2a258863",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/l03w1zc8/elasticated",
-   "songshare_url": "https://songshare.com/track/l03w1zc8",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "l03w1zc8"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2737935f4ddff61ec4c2a258863",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2737935f4ddff61ec4c2a258863",
+   "songshare_url": "https://songshare.com/track/l03w1zc8"
   },
   {
    "label": "Enhanced Progressive",
@@ -371,16 +371,16 @@
    "artists": "Nitrous Oxide",
    "release_type": "Single",
    "release_date": "2026-11-13",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273d6cf9a5e23cde61cd629c266",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273d6cf9a5e23cde61cd629c266",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/jrib03hx/launch-control",
-   "songshare_url": "https://songshare.com/track/jrib03hx",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "jrib03hx"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273d6cf9a5e23cde61cd629c266",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273d6cf9a5e23cde61cd629c266",
+   "songshare_url": "https://songshare.com/track/jrib03hx"
   },
   {
    "label": "Colorize",
@@ -388,16 +388,16 @@
    "artists": "Lipless",
    "release_type": "Single",
    "release_date": "2026-11-13",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b27387c9eb446275d37a457134d8",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27387c9eb446275d37a457134d8",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/dzri3ow7/some-kind-of-feeling",
-   "songshare_url": "https://songshare.com/track/dzri3ow7",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "dzri3ow7"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b27387c9eb446275d37a457134d8",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27387c9eb446275d37a457134d8",
+   "songshare_url": "https://songshare.com/track/dzri3ow7"
   },
   {
    "label": "Enhanced Chill",
@@ -405,16 +405,16 @@
    "artists": "Boehm",
    "release_type": "Single",
    "release_date": "2026-11-11",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273297084324886cd8a7fd4fb5d",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273297084324886cd8a7fd4fb5d",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/51mbp6ah/falling-like-the-rain",
-   "songshare_url": "https://songshare.com/track/51mbp6ah",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "51mbp6ah"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273297084324886cd8a7fd4fb5d",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273297084324886cd8a7fd4fb5d",
+   "songshare_url": "https://songshare.com/track/51mbp6ah"
   },
   {
    "label": "Shapes Of Solitude",
@@ -422,17 +422,17 @@
    "artists": "PRAANA SHAKTI",
    "release_type": "EP",
    "release_date": "2026-11-11",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273d36388b1ebac7b91ea82e75a",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273d36388b1ebac7b91ea82e75a",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/6a8fwpuy/nirvikalpa-subtle-motion",
-   "songshare_url": "https://songshare.com/track/6a8fwpuy",
    "track_count": 2,
    "album_id": "u1jfbdsz",
    "track_ids": [
     "6a8fwpuy",
     "8n0yrqlj"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273d36388b1ebac7b91ea82e75a",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273d36388b1ebac7b91ea82e75a",
+   "songshare_url": "https://songshare.com/track/6a8fwpuy"
   },
   {
    "label": "Shapes Of Solitude",
@@ -440,16 +440,16 @@
    "artists": "PRAANA SHAKTI",
    "release_type": "Single",
    "release_date": "2026-11-09",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273983fb8c3dc755a10e758a447",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273983fb8c3dc755a10e758a447",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/8fjul9nc/held-by-nothingness",
-   "songshare_url": "https://songshare.com/track/8fjul9nc",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "8fjul9nc"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273983fb8c3dc755a10e758a447",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273983fb8c3dc755a10e758a447",
+   "songshare_url": "https://songshare.com/track/8fjul9nc"
   },
   {
    "label": "Enhanced Recordings",
@@ -457,12 +457,9 @@
    "artists": "Morgin Madison",
    "release_type": "Album",
    "release_date": "2026-11-06",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273b3f614b274dcf6eb723340b3",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273b3f614b274dcf6eb723340b3",
    "spotify_url": "https://open.spotify.com/album/1YqLq7nb05rncYBumJcCi9",
    "songstats_url": "https://songstats.com/track/l7t0jqhu/everything",
-   "songshare_url": "https://songshare.com/track/l7t0jqhu",
-   "track_count": 13,
+   "track_count": 8,
    "album_id": "7fptji3w",
    "track_ids": [
     "l7t0jqhu",
@@ -473,7 +470,10 @@
     "6xvzuypq",
     "b74wyho5",
     "41x265ku"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273b3f614b274dcf6eb723340b3",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273b3f614b274dcf6eb723340b3",
+   "songshare_url": "https://songshare.com/track/l7t0jqhu"
   },
   {
    "label": "Enhanced Progressive",
@@ -481,16 +481,16 @@
    "artists": "Johan Vilborg",
    "release_type": "Single",
    "release_date": "2026-11-06",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273ccd5f429fab80472512610dc",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273ccd5f429fab80472512610dc",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/7d0cifve/elevate",
-   "songshare_url": "https://songshare.com/track/7d0cifve",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "7d0cifve"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273ccd5f429fab80472512610dc",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273ccd5f429fab80472512610dc",
+   "songshare_url": "https://songshare.com/track/7d0cifve"
   },
   {
    "label": "Colorize",
@@ -498,11 +498,8 @@
    "artists": "Polar Inc.",
    "release_type": "EP",
    "release_date": "2026-11-06",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2737e904cfe14df35d2220c4235",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2737e904cfe14df35d2220c4235",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/ni4ax163/agulhas",
-   "songshare_url": "https://songshare.com/track/ni4ax163",
    "track_count": 5,
    "album_id": "c6eilot7",
    "track_ids": [
@@ -511,7 +508,10 @@
     "54s2nwjb",
     "3gd9bawv",
     "z0qhj2xo"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2737e904cfe14df35d2220c4235",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2737e904cfe14df35d2220c4235",
+   "songshare_url": "https://songshare.com/track/ni4ax163"
   },
   {
    "label": "Shapes Of Solitude",
@@ -519,16 +519,16 @@
    "artists": "PRAANA SHAKTI",
    "release_type": "Single",
    "release_date": "2026-11-06",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273586bbd8fe51d4968f83493ac",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273586bbd8fe51d4968f83493ac",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/zfbda361/the-softest-somewhere",
-   "songshare_url": "https://songshare.com/track/zfbda361",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "zfbda361"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273586bbd8fe51d4968f83493ac",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273586bbd8fe51d4968f83493ac",
+   "songshare_url": "https://songshare.com/track/zfbda361"
   },
   {
    "label": "Enhanced Recordings",
@@ -536,16 +536,16 @@
    "artists": "anamē & Elmar",
    "release_type": "Single",
    "release_date": "2026-11-04",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273acef1da7e92772d598e03853",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273acef1da7e92772d598e03853",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/sz5pcjq4/you-don-t-think-i-love-you",
-   "songshare_url": "https://songshare.com/track/sz5pcjq4",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "sz5pcjq4"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273acef1da7e92772d598e03853",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273acef1da7e92772d598e03853",
+   "songshare_url": "https://songshare.com/track/sz5pcjq4"
   },
   {
    "label": "Colorize",
@@ -553,17 +553,17 @@
    "artists": "Falden",
    "release_type": "EP",
    "release_date": "2026-11-04",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273b42a86f435f7bdc18fb36349",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273b42a86f435f7bdc18fb36349",
    "spotify_url": "https://open.spotify.com/album/2yVMVUKaK6xgCVXKcNp03W",
    "songstats_url": "https://songstats.com/track/s5ihun9y/in-the-dark",
-   "songshare_url": "https://songshare.com/track/s5ihun9y",
-   "track_count": 5,
+   "track_count": 2,
    "album_id": "kp16jrdc",
    "track_ids": [
     "s5ihun9y",
     "qd0xhgj8"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273b42a86f435f7bdc18fb36349",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273b42a86f435f7bdc18fb36349",
+   "songshare_url": "https://songshare.com/track/s5ihun9y"
   },
   {
    "label": "Enhanced Chill",
@@ -571,17 +571,17 @@
    "artists": "w.ill & Iskarelyn",
    "release_type": "EP",
    "release_date": "2026-11-04",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b27343a6226d0d4aeabba611fcb8",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27343a6226d0d4aeabba611fcb8",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/k4azi9v2/blossom",
-   "songshare_url": "https://songshare.com/track/k4azi9v2",
    "track_count": 2,
    "album_id": "uio3a0n5",
    "track_ids": [
     "k4azi9v2",
     "5x1q4f9c"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b27343a6226d0d4aeabba611fcb8",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27343a6226d0d4aeabba611fcb8",
+   "songshare_url": "https://songshare.com/track/k4azi9v2"
   },
   {
    "label": "Enhanced Recordings",
@@ -589,18 +589,18 @@
    "artists": "Audien & LUKE ALEXANDER",
    "release_type": "EP",
    "release_date": "2026-11-02",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2731ae23f3873d8d3d23c665762",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2731ae23f3873d8d3d23c665762",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/8mycr20h/7-miles-high-panuma-remix",
-   "songshare_url": "https://songshare.com/track/8mycr20h",
    "track_count": 3,
    "album_id": "o40pus2f",
    "track_ids": [
     "8mycr20h",
     "y10ltohq",
     "u14fhxyk"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2731ae23f3873d8d3d23c665762",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2731ae23f3873d8d3d23c665762",
+   "songshare_url": "https://songshare.com/track/8mycr20h"
   },
   {
    "label": "Enhanced Recordings",
@@ -608,16 +608,16 @@
    "artists": "Martin Trevy",
    "release_type": "Single",
    "release_date": "2026-10-30",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2736c6fe188e44d2d41cb60d9e9",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2736c6fe188e44d2d41cb60d9e9",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/r10wasbj/ghost-town",
-   "songshare_url": "https://songshare.com/track/r10wasbj",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "r10wasbj"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2736c6fe188e44d2d41cb60d9e9",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2736c6fe188e44d2d41cb60d9e9",
+   "songshare_url": "https://songshare.com/track/r10wasbj"
   },
   {
    "label": "Enhanced Progressive",
@@ -625,16 +625,16 @@
    "artists": "SØNIN & DJ CØSMIC DREAM",
    "release_type": "EP",
    "release_date": "2026-10-30",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2731eb7d67284d1d0afb98b6c73",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2731eb7d67284d1d0afb98b6c73",
    "spotify_url": "https://open.spotify.com/album/4RuLAoB4mto4rWqSldaKS1",
    "songstats_url": "https://songstats.com/track/s2h9zm7k/free",
-   "songshare_url": "https://songshare.com/track/s2h9zm7k",
-   "track_count": 4,
+   "track_count": 1,
    "album_id": "eh08mfp7",
    "track_ids": [
     "s2h9zm7k"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2731eb7d67284d1d0afb98b6c73",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2731eb7d67284d1d0afb98b6c73",
+   "songshare_url": "https://songshare.com/track/s2h9zm7k"
   },
   {
    "label": "Colorize",
@@ -642,17 +642,17 @@
    "artists": "Matt Fax & Helsloot",
    "release_type": "EP",
    "release_date": "2026-10-30",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2733e0a1443884add4bed42f20a",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2733e0a1443884add4bed42f20a",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/apesxhq2/to-the-ground-helsloot-remix",
-   "songshare_url": "https://songshare.com/track/apesxhq2",
    "track_count": 2,
    "album_id": "tbalcw05",
    "track_ids": [
     "apesxhq2",
     "xz8bhdfy"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2733e0a1443884add4bed42f20a",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2733e0a1443884add4bed42f20a",
+   "songshare_url": "https://songshare.com/track/apesxhq2"
   },
   {
    "label": "Colorize",
@@ -660,16 +660,16 @@
    "artists": "L.GU. & Jesabel",
    "release_type": "Single",
    "release_date": "2026-10-28",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273fdf3a5052e9051b292e36fa4",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273fdf3a5052e9051b292e36fa4",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/widuackh/in-your-mind",
-   "songshare_url": "https://songshare.com/track/widuackh",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "widuackh"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273fdf3a5052e9051b292e36fa4",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273fdf3a5052e9051b292e36fa4",
+   "songshare_url": "https://songshare.com/track/widuackh"
   },
   {
    "label": "Enhanced Chill",
@@ -677,16 +677,16 @@
    "artists": "Salright",
    "release_type": "Single",
    "release_date": "2026-10-28",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2733e2d66f8bdaddfb22c244635",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2733e2d66f8bdaddfb22c244635",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/szcyol6w/empty-space",
-   "songshare_url": "https://songshare.com/track/szcyol6w",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "szcyol6w"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2733e2d66f8bdaddfb22c244635",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2733e2d66f8bdaddfb22c244635",
+   "songshare_url": "https://songshare.com/track/szcyol6w"
   },
   {
    "label": "Colorize",
@@ -694,18 +694,18 @@
    "artists": "Various Artists",
    "release_type": "EP",
    "release_date": "2026-10-26",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b27381732255295db0f2960fe5a6",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27381732255295db0f2960fe5a6",
    "spotify_url": "https://open.spotify.com/album/02WdAi4oej96cyK7zSagbv",
    "songstats_url": "https://songstats.com/track/vmqkusec/one-more-day",
-   "songshare_url": "https://songshare.com/track/vmqkusec",
-   "track_count": 4,
+   "track_count": 3,
    "album_id": "ov89t2l7",
    "track_ids": [
     "vmqkusec",
     "zpbdy62i",
     "w9pfc802"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b27381732255295db0f2960fe5a6",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27381732255295db0f2960fe5a6",
+   "songshare_url": "https://songshare.com/track/vmqkusec"
   },
   {
    "label": "Enhanced Recordings",
@@ -713,33 +713,33 @@
    "artists": "Cubicore",
    "release_type": "Single",
    "release_date": "2026-10-23",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2733367e3a8551c774b7f459fe0",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2733367e3a8551c774b7f459fe0",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/z20193cs/remain",
-   "songshare_url": "https://songshare.com/track/z20193cs",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "z20193cs"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2733367e3a8551c774b7f459fe0",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2733367e3a8551c774b7f459fe0",
+   "songshare_url": "https://songshare.com/track/z20193cs"
   },
   {
    "label": "Enhanced Progressive",
    "title": "Believe In More",
-   "artists": "dj try & Solare",
+   "artists": "sølare, dj try & Slare",
    "release_type": "Single",
    "release_date": "2026-10-23",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2738a1829009f184b3d6ff4d497",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2738a1829009f184b3d6ff4d497",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/t4vd71ib/believe-in-more",
-   "songshare_url": "https://songshare.com/track/t4vd71ib",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "t4vd71ib"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2738a1829009f184b3d6ff4d497",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2738a1829009f184b3d6ff4d497",
+   "songshare_url": "https://songshare.com/track/t4vd71ib"
   },
   {
    "label": "Enhanced Chill",
@@ -747,17 +747,17 @@
    "artists": "Moon Kyoo & cypress",
    "release_type": "EP",
    "release_date": "2026-10-21",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273901d86878e4e54f13afb9c9a",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273901d86878e4e54f13afb9c9a",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/1ird6t8l/indigo-garden",
-   "songshare_url": "https://songshare.com/track/1ird6t8l",
    "track_count": 2,
    "album_id": "e45apgb6",
    "track_ids": [
     "1ird6t8l",
     "4f5cr0l2"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273901d86878e4e54f13afb9c9a",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273901d86878e4e54f13afb9c9a",
+   "songshare_url": "https://songshare.com/track/1ird6t8l"
   },
   {
    "label": "Enhanced Recordings",
@@ -916,38 +916,38 @@
   },
   {
    "label": "Shapes Of Solitude",
-   "title": "Orbiting REM",
-   "artists": "PRAANA SHAKTI",
-   "release_type": "Single",
-   "release_date": "2026-10-09",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2732e6c4ac2f589b205d3ef0eec",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2732e6c4ac2f589b205d3ef0eec",
-   "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/57gyq3ve/orbiting-rem",
-   "songshare_url": "https://songshare.com/track/57gyq3ve",
-   "track_count": 1,
-   "album_id": null,
-   "track_ids": [
-    "57gyq3ve"
-   ]
-  },
-  {
-   "label": "Shapes Of Solitude",
    "title": "Waves Of Beauty / The Absolute",
    "artists": "PRAANA SHAKTI",
    "release_type": "EP",
    "release_date": "2026-10-09",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273f4255de3e4f3a4bf88911edd",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273f4255de3e4f3a4bf88911edd",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/8lw0q9gd/waves-of-beauty",
-   "songshare_url": "https://songshare.com/track/8lw0q9gd",
    "track_count": 2,
    "album_id": "vcq1xfld",
    "track_ids": [
     "8lw0q9gd",
     "c1fsa9x8"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273f4255de3e4f3a4bf88911edd",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273f4255de3e4f3a4bf88911edd",
+   "songshare_url": "https://songshare.com/track/8lw0q9gd"
+  },
+  {
+   "label": "Shapes Of Solitude",
+   "title": "Orbiting REM",
+   "artists": "PRAANA SHAKTI",
+   "release_type": "Single",
+   "release_date": "2026-10-09",
+   "spotify_url": null,
+   "songstats_url": "https://songstats.com/track/57gyq3ve/orbiting-rem",
+   "track_count": 1,
+   "album_id": null,
+   "track_ids": [
+    "57gyq3ve"
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2732e6c4ac2f589b205d3ef0eec",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2732e6c4ac2f589b205d3ef0eec",
+   "songshare_url": "https://songshare.com/track/57gyq3ve"
   },
   {
    "label": "Colorize",
@@ -1081,17 +1081,17 @@
    "artists": "Night Sadhana",
    "release_type": "EP",
    "release_date": "2026-10-02",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2739df7b3b40564854f60188896",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2739df7b3b40564854f60188896",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/yk0egbo3/13th-density-avyakta",
-   "songshare_url": "https://songshare.com/track/yk0egbo3",
    "track_count": 2,
    "album_id": null,
    "track_ids": [
     "yk0egbo3",
     "r84lzm73"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2739df7b3b40564854f60188896",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2739df7b3b40564854f60188896",
+   "songshare_url": "https://songshare.com/track/yk0egbo3"
   },
   {
    "label": "Colorize",
@@ -1133,17 +1133,17 @@
    "artists": "stillgrove",
    "release_type": "EP",
    "release_date": "2026-09-30",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273eb100ac80ce2fb7012d99274",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273eb100ac80ce2fb7012d99274",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/qao5tbvx/layers-of-breath",
-   "songshare_url": "https://songshare.com/track/qao5tbvx",
    "track_count": 2,
    "album_id": null,
    "track_ids": [
     "qao5tbvx",
     "850gwrla"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273eb100ac80ce2fb7012d99274",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273eb100ac80ce2fb7012d99274",
+   "songshare_url": "https://songshare.com/track/qao5tbvx"
   },
   {
    "label": "Colorize",
@@ -1450,16 +1450,16 @@
    "artists": "Lotus Moon",
    "release_type": "Single",
    "release_date": "2026-09-09",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2739a2709d81a3739acc7fbcb44",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2739a2709d81a3739acc7fbcb44",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/srfyu084/dawn-for-the-soul",
-   "songshare_url": "https://songshare.com/track/srfyu084",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "srfyu084"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2739a2709d81a3739acc7fbcb44",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2739a2709d81a3739acc7fbcb44",
+   "songshare_url": "https://songshare.com/track/srfyu084"
   },
   {
    "label": "Colorize",
@@ -1740,17 +1740,17 @@
    "artists": "stillgrove",
    "release_type": "EP",
    "release_date": "2026-08-19",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2737edda03e1be6a39d435157e5",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2737edda03e1be6a39d435157e5",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/3vx7y10o/lightforms",
-   "songshare_url": "https://songshare.com/track/3vx7y10o",
    "track_count": 2,
    "album_id": null,
    "track_ids": [
     "3vx7y10o",
     "cwyu8oij"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2737edda03e1be6a39d435157e5",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2737edda03e1be6a39d435157e5",
+   "songshare_url": "https://songshare.com/track/3vx7y10o"
   },
   {
    "label": "Enhanced Recordings",
@@ -1809,16 +1809,16 @@
    "artists": "PRAANA SHAKTI",
    "release_type": "Single",
    "release_date": "2026-08-12",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2734c1a30e69ca8502c59788d0b",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2734c1a30e69ca8502c59788d0b",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/f4rmhzep/before-language",
-   "songshare_url": "https://songshare.com/track/f4rmhzep",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "f4rmhzep"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2734c1a30e69ca8502c59788d0b",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2734c1a30e69ca8502c59788d0b",
+   "songshare_url": "https://songshare.com/track/f4rmhzep"
   },
   {
    "label": "Enhanced Recordings",
@@ -1877,16 +1877,16 @@
    "artists": "Dreamlapse Dimensions",
    "release_type": "Single",
    "release_date": "2026-08-05",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b27358e72f6640077269d5f5276e",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27358e72f6640077269d5f5276e",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/s263ovme/equinox",
-   "songshare_url": "https://songshare.com/track/s263ovme",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "s263ovme"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b27358e72f6640077269d5f5276e",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27358e72f6640077269d5f5276e",
+   "songshare_url": "https://songshare.com/track/s263ovme"
   },
   {
    "label": "Enhanced Recordings",
@@ -2030,16 +2030,16 @@
    "artists": "Sizmara & Feathervane",
    "release_type": "Single",
    "release_date": "2026-07-22",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273769363896a255a1893d1e026",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273769363896a255a1893d1e026",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/pc15km39/sense-of-absence",
-   "songshare_url": "https://songshare.com/track/pc15km39",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "pc15km39"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273769363896a255a1893d1e026",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273769363896a255a1893d1e026",
+   "songshare_url": "https://songshare.com/track/pc15km39"
   },
   {
    "label": "Enhanced Recordings",
@@ -2577,17 +2577,17 @@
    "artists": "stillgrove",
    "release_type": "EP",
    "release_date": "2026-05-13",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2731b8846fee5c7d5933fd49f6d",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2731b8846fee5c7d5933fd49f6d",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/1vx60wiy/soma-drift",
-   "songshare_url": "https://songshare.com/track/1vx60wiy",
    "track_count": 2,
    "album_id": null,
    "track_ids": [
     "1vx60wiy",
     "sorbwh92"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2731b8846fee5c7d5933fd49f6d",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2731b8846fee5c7d5933fd49f6d",
+   "songshare_url": "https://songshare.com/track/1vx60wiy"
   },
   {
    "label": "Enhanced Recordings",
@@ -2867,16 +2867,16 @@
    "artists": "Ilyndria",
    "release_type": "Single",
    "release_date": "2026-01-14",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2736eccdbab385f3c6a07324f52",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2736eccdbab385f3c6a07324f52",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/d0quyjne/journey-of-the-stratosphere",
-   "songshare_url": "https://songshare.com/track/d0quyjne",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "d0quyjne"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2736eccdbab385f3c6a07324f52",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2736eccdbab385f3c6a07324f52",
+   "songshare_url": "https://songshare.com/track/d0quyjne"
   },
   {
    "label": "Shapes Of Solitude",
@@ -2884,17 +2884,17 @@
    "artists": "PRAANA SHAKTI",
    "release_type": "EP",
    "release_date": "2026-01-07",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b27350a242ee24eeb1c3513b2bd6",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27350a242ee24eeb1c3513b2bd6",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/uzxvo03f/an-open-window",
-   "songshare_url": "https://songshare.com/track/uzxvo03f",
    "track_count": 2,
    "album_id": null,
    "track_ids": [
     "uzxvo03f",
     "n8slbcho"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b27350a242ee24eeb1c3513b2bd6",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27350a242ee24eeb1c3513b2bd6",
+   "songshare_url": "https://songshare.com/track/uzxvo03f"
   },
   {
    "label": "Shapes Of Solitude",
@@ -2902,16 +2902,16 @@
    "artists": "Atlantic Dawn",
    "release_type": "Single",
    "release_date": "2025-12-17",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b27396c4d493d735279ecf0648c5",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27396c4d493d735279ecf0648c5",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/7yr3zkiw/immersion",
-   "songshare_url": "https://songshare.com/track/7yr3zkiw",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "7yr3zkiw"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b27396c4d493d735279ecf0648c5",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27396c4d493d735279ecf0648c5",
+   "songshare_url": "https://songshare.com/track/7yr3zkiw"
   },
   {
    "label": "Shapes Of Solitude",
@@ -2919,16 +2919,16 @@
    "artists": "Dreamlapse Dimensions",
    "release_type": "Single",
    "release_date": "2025-12-10",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273b36617e6fbdd6c5e93978617",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273b36617e6fbdd6c5e93978617",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/6p2tky8j/lightworker",
-   "songshare_url": "https://songshare.com/track/6p2tky8j",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "6p2tky8j"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273b36617e6fbdd6c5e93978617",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273b36617e6fbdd6c5e93978617",
+   "songshare_url": "https://songshare.com/track/6p2tky8j"
   },
   {
    "label": "Shapes Of Solitude",
@@ -2936,17 +2936,17 @@
    "artists": "Maitreya",
    "release_type": "EP",
    "release_date": "2025-12-03",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2730807abf15f1833a434923a3e",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2730807abf15f1833a434923a3e",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/k348mova/eternally-generative",
-   "songshare_url": "https://songshare.com/track/k348mova",
    "track_count": 2,
    "album_id": null,
    "track_ids": [
     "k348mova",
     "sg9ik7ou"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2730807abf15f1833a434923a3e",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2730807abf15f1833a434923a3e",
+   "songshare_url": "https://songshare.com/track/k348mova"
   },
   {
    "label": "Shapes Of Solitude",
@@ -2954,11 +2954,8 @@
    "artists": "Lotus Moon",
    "release_type": "Album",
    "release_date": "2025-11-19",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273c62462665d5247a0e79e8dca",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273c62462665d5247a0e79e8dca",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/cexp17r9/where-the-light-first-speaks",
-   "songshare_url": "https://songshare.com/track/cexp17r9",
    "track_count": 10,
    "album_id": null,
    "track_ids": [
@@ -2972,7 +2969,10 @@
     "zr7qkoeh",
     "hlekdx3j",
     "5u2bsnpd"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273c62462665d5247a0e79e8dca",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273c62462665d5247a0e79e8dca",
+   "songshare_url": "https://songshare.com/track/cexp17r9"
   },
   {
    "label": "Shapes Of Solitude",
@@ -2980,17 +2980,17 @@
    "artists": "Feathervane",
    "release_type": "EP",
    "release_date": "2025-11-05",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2732b61122d49967dc9e3cbd7b6",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2732b61122d49967dc9e3cbd7b6",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/tgde9l6y/amor-infinitudes",
-   "songshare_url": "https://songshare.com/track/tgde9l6y",
    "track_count": 2,
    "album_id": null,
    "track_ids": [
     "tgde9l6y",
     "746vmhzl"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2732b61122d49967dc9e3cbd7b6",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2732b61122d49967dc9e3cbd7b6",
+   "songshare_url": "https://songshare.com/track/tgde9l6y"
   },
   {
    "label": "Shapes Of Solitude",
@@ -2998,11 +2998,8 @@
    "artists": "Dreamlapse Dimensions",
    "release_type": "Album",
    "release_date": "2025-10-15",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2730b5f8addb392061b307ed2e3",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2730b5f8addb392061b307ed2e3",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/i9bwq5v1/moonspell",
-   "songshare_url": "https://songshare.com/track/i9bwq5v1",
    "track_count": 9,
    "album_id": null,
    "track_ids": [
@@ -3015,7 +3012,10 @@
     "1fcz9weg",
     "zg2hde4i",
     "bqmr0tu9"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2730b5f8addb392061b307ed2e3",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2730b5f8addb392061b307ed2e3",
+   "songshare_url": "https://songshare.com/track/i9bwq5v1"
   },
   {
    "label": "Shapes Of Solitude",
@@ -3023,16 +3023,16 @@
    "artists": "PRAANA SHAKTI",
    "release_type": "Single",
    "release_date": "2025-10-01",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b27347422058ea08bd8da87bc8c2",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27347422058ea08bd8da87bc8c2",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/wlbj96gm/where-the-silence-walks",
-   "songshare_url": "https://songshare.com/track/wlbj96gm",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "wlbj96gm"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b27347422058ea08bd8da87bc8c2",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27347422058ea08bd8da87bc8c2",
+   "songshare_url": "https://songshare.com/track/wlbj96gm"
   },
   {
    "label": "Shapes Of Solitude",
@@ -3040,16 +3040,16 @@
    "artists": "Dreamlapse Dimensions",
    "release_type": "Single",
    "release_date": "2025-09-17",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273de15808b8891832054503ee5",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273de15808b8891832054503ee5",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/83hmbluz/the-rooted-ascent",
-   "songshare_url": "https://songshare.com/track/83hmbluz",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "83hmbluz"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273de15808b8891832054503ee5",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273de15808b8891832054503ee5",
+   "songshare_url": "https://songshare.com/track/83hmbluz"
   },
   {
    "label": "Shapes Of Solitude",
@@ -3057,16 +3057,16 @@
    "artists": "Feathervane & OREONIC",
    "release_type": "Single",
    "release_date": "2025-09-03",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b27312a65ace0bab2d8a6a76aff6",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27312a65ace0bab2d8a6a76aff6",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/pa6e7cfk/parthenia-glow",
-   "songshare_url": "https://songshare.com/track/pa6e7cfk",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "pa6e7cfk"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b27312a65ace0bab2d8a6a76aff6",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27312a65ace0bab2d8a6a76aff6",
+   "songshare_url": "https://songshare.com/track/pa6e7cfk"
   },
   {
    "label": "Shapes Of Solitude",
@@ -3074,16 +3074,16 @@
    "artists": "PRAANA SHAKTI",
    "release_type": "Single",
    "release_date": "2025-08-20",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2731a185c13eb708f3e823b45fa",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2731a185c13eb708f3e823b45fa",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/2nkt1i68/gravity-s-prayer",
-   "songshare_url": "https://songshare.com/track/2nkt1i68",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "2nkt1i68"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2731a185c13eb708f3e823b45fa",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2731a185c13eb708f3e823b45fa",
+   "songshare_url": "https://songshare.com/track/2nkt1i68"
   },
   {
    "label": "Shapes Of Solitude",
@@ -3091,16 +3091,16 @@
    "artists": "PRAANA SHAKTI",
    "release_type": "Single",
    "release_date": "2025-07-23",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273fb8ecfea45ad38607b13d8be",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273fb8ecfea45ad38607b13d8be",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/cbvxg9f5/navarana",
-   "songshare_url": "https://songshare.com/track/cbvxg9f5",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "cbvxg9f5"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273fb8ecfea45ad38607b13d8be",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273fb8ecfea45ad38607b13d8be",
+   "songshare_url": "https://songshare.com/track/cbvxg9f5"
   },
   {
    "label": "Shapes Of Solitude",
@@ -3108,11 +3108,8 @@
    "artists": "Dreamlapse Dimensions",
    "release_type": "EP",
    "release_date": "2025-07-16",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2730e3ce975c9fbedee0aa0152c",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2730e3ce975c9fbedee0aa0152c",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/g31tmd8q/new-moon-ritual",
-   "songshare_url": "https://songshare.com/track/g31tmd8q",
    "track_count": 6,
    "album_id": null,
    "track_ids": [
@@ -3122,7 +3119,10 @@
     "vm91sxio",
     "rvbz3u05",
     "dsyci30g"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2730e3ce975c9fbedee0aa0152c",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2730e3ce975c9fbedee0aa0152c",
+   "songshare_url": "https://songshare.com/track/g31tmd8q"
   },
   {
    "label": "Shapes Of Solitude",
@@ -3130,16 +3130,16 @@
    "artists": "Dreamlapse Dimensions",
    "release_type": "Single",
    "release_date": "2025-06-25",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273854b8db4e58ef75706a15113",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273854b8db4e58ef75706a15113",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/xrzeq104/111-portal",
-   "songshare_url": "https://songshare.com/track/xrzeq104",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "xrzeq104"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273854b8db4e58ef75706a15113",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273854b8db4e58ef75706a15113",
+   "songshare_url": "https://songshare.com/track/xrzeq104"
   },
   {
    "label": "Shapes Of Solitude",
@@ -3147,16 +3147,16 @@
    "artists": "Maitreya",
    "release_type": "Single",
    "release_date": "2025-06-18",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2736fb7191aa91e14060f3357c5",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2736fb7191aa91e14060f3357c5",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/q7nslh2o/celestial-voices",
-   "songshare_url": "https://songshare.com/track/q7nslh2o",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "q7nslh2o"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2736fb7191aa91e14060f3357c5",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2736fb7191aa91e14060f3357c5",
+   "songshare_url": "https://songshare.com/track/q7nslh2o"
   },
   {
    "label": "Shapes Of Solitude",
@@ -3164,11 +3164,8 @@
    "artists": "inHarmony Media & Hohm",
    "release_type": "Album",
    "release_date": "2025-06-04",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b27366b203f6ec90d4a459a3bb7f",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27366b203f6ec90d4a459a3bb7f",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/8dgn59ab/my-body-is-aligned-174hz",
-   "songshare_url": "https://songshare.com/track/8dgn59ab",
    "track_count": 10,
    "album_id": null,
    "track_ids": [
@@ -3182,7 +3179,10 @@
     "a7pv2etl",
     "a4tlvjor",
     "z4bsh6jm"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b27366b203f6ec90d4a459a3bb7f",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27366b203f6ec90d4a459a3bb7f",
+   "songshare_url": "https://songshare.com/track/8dgn59ab"
   },
   {
    "label": "Shapes Of Solitude",
@@ -3190,16 +3190,16 @@
    "artists": "John Grand",
    "release_type": "Single",
    "release_date": "2025-05-21",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2739e5b7fb344477d4e35721e2a",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2739e5b7fb344477d4e35721e2a",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/7rame0qo/iridae",
-   "songshare_url": "https://songshare.com/track/7rame0qo",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "7rame0qo"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2739e5b7fb344477d4e35721e2a",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2739e5b7fb344477d4e35721e2a",
+   "songshare_url": "https://songshare.com/track/7rame0qo"
   },
   {
    "label": "Shapes Of Solitude",
@@ -3207,16 +3207,16 @@
    "artists": "Feathervane",
    "release_type": "Single",
    "release_date": "2025-05-14",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b27341fe5365df6bc3a593c29ec4",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27341fe5365df6bc3a593c29ec4",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/svt472bu/synthesize-you",
-   "songshare_url": "https://songshare.com/track/svt472bu",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "svt472bu"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b27341fe5365df6bc3a593c29ec4",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b27341fe5365df6bc3a593c29ec4",
+   "songshare_url": "https://songshare.com/track/svt472bu"
   },
   {
    "label": "Shapes Of Solitude",
@@ -3224,16 +3224,16 @@
    "artists": "John Grand",
    "release_type": "Single",
    "release_date": "2025-04-30",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273e9f6d42498ec70f3f034f320",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273e9f6d42498ec70f3f034f320",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/kep7noig/selenos",
-   "songshare_url": "https://songshare.com/track/kep7noig",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "kep7noig"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273e9f6d42498ec70f3f034f320",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273e9f6d42498ec70f3f034f320",
+   "songshare_url": "https://songshare.com/track/kep7noig"
   },
   {
    "label": "Shapes Of Solitude",
@@ -3241,16 +3241,16 @@
    "artists": "PRAANA SHAKTI",
    "release_type": "Single",
    "release_date": "2025-04-23",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273fe9d2a3ee14f9dafa36fec6b",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273fe9d2a3ee14f9dafa36fec6b",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/85q1o6gl/liminal-fountain",
-   "songshare_url": "https://songshare.com/track/85q1o6gl",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "85q1o6gl"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273fe9d2a3ee14f9dafa36fec6b",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273fe9d2a3ee14f9dafa36fec6b",
+   "songshare_url": "https://songshare.com/track/85q1o6gl"
   },
   {
    "label": "Shapes Of Solitude",
@@ -3258,16 +3258,16 @@
    "artists": "Ilyndria",
    "release_type": "Single",
    "release_date": "2025-04-02",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b273bacac4be2c99ca631cf4c144",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273bacac4be2c99ca631cf4c144",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/230gynja/resonance",
-   "songshare_url": "https://songshare.com/track/230gynja",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "230gynja"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273bacac4be2c99ca631cf4c144",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273bacac4be2c99ca631cf4c144",
+   "songshare_url": "https://songshare.com/track/230gynja"
   },
   {
    "label": "Shapes Of Solitude",
@@ -3275,16 +3275,16 @@
    "artists": "Maitreya",
    "release_type": "Single",
    "release_date": "2025-03-26",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2731d5c057d0181baddffc99f29",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2731d5c057d0181baddffc99f29",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/4wfe97qy/fontanelle",
-   "songshare_url": "https://songshare.com/track/4wfe97qy",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "4wfe97qy"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2731d5c057d0181baddffc99f29",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2731d5c057d0181baddffc99f29",
+   "songshare_url": "https://songshare.com/track/4wfe97qy"
   },
   {
    "label": "Shapes Of Solitude",
@@ -3292,16 +3292,16 @@
    "artists": "PRAKASHA",
    "release_type": "Single",
    "release_date": "2025-03-19",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2737f6334699394e08b5852b9b2",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2737f6334699394e08b5852b9b2",
    "spotify_url": null,
    "songstats_url": "https://songstats.com/track/chi0tz4y/interpretations",
-   "songshare_url": "https://songshare.com/track/chi0tz4y",
    "track_count": 1,
    "album_id": null,
    "track_ids": [
     "chi0tz4y"
-   ]
+   ],
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2737f6334699394e08b5852b9b2",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2737f6334699394e08b5852b9b2",
+   "songshare_url": "https://songshare.com/track/chi0tz4y"
   }
  ]
 }
