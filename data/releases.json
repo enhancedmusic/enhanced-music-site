@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:39:54+00:00",
+ "generated_at": "2026-12-19T06:50:00+00:00",
  "today": "2026-12-19",
  "labels": [
   "Enhanced Recordings",
@@ -24,6 +24,23 @@
    "album_id": null,
    "track_ids": [
     "usahqytg"
+   ]
+  },
+  {
+   "label": "Enhanced Progressive",
+   "title": "Promiseland (ABGT708)",
+   "artists": "Fehrplay",
+   "release_type": "Single",
+   "release_date": "2026-12-18",
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b273e7df2a88eaeaf54e0d60d27d",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b273e7df2a88eaeaf54e0d60d27d",
+   "spotify_url": null,
+   "songstats_url": "https://songstats.com/track/379wkon6/promiseland-abgt708",
+   "songshare_url": "https://songshare.com/track/379wkon6",
+   "track_count": 1,
+   "album_id": null,
+   "track_ids": [
+    "379wkon6"
    ]
   },
   {
@@ -2883,23 +2900,6 @@
    "album_id": null,
    "track_ids": [
     "tbo1ha67"
-   ]
-  },
-  {
-   "label": "Enhanced Progressive",
-   "title": "Beamer",
-   "artists": "LEV & Lake Taro",
-   "release_type": "Single",
-   "release_date": "2026-03-13",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2736b0b3cff5d8e5e8c57c7396a",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2736b0b3cff5d8e5e8c57c7396a",
-   "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/jevishy7/beamer",
-   "songshare_url": "https://songshare.com/track/jevishy7",
-   "track_count": 1,
-   "album_id": null,
-   "track_ids": [
-    "jevishy7"
    ]
   },
   {
