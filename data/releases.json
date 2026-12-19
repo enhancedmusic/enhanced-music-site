@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T12:44:15+00:00",
- "today": "2026-12-18",
+ "generated_at": "2026-12-19T00:39:54+00:00",
+ "today": "2026-12-19",
  "labels": [
   "Enhanced Recordings",
   "Enhanced Progressive",
@@ -9,6 +9,23 @@
   "Shapes Of Solitude"
  ],
  "releases": [
+  {
+   "label": "Enhanced Progressive",
+   "title": "Set Me Free",
+   "artists": "Whoiskumi",
+   "release_type": "Single",
+   "release_date": "2026-12-18",
+   "cover_url": "https://i.scdn.co/image/ab67616d0000b2735ed6ab8738ca7948e478b6a9",
+   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2735ed6ab8738ca7948e478b6a9",
+   "spotify_url": null,
+   "songstats_url": "https://songstats.com/track/usahqytg/set-me-free",
+   "songshare_url": "https://songshare.com/track/usahqytg",
+   "track_count": 1,
+   "album_id": null,
+   "track_ids": [
+    "usahqytg"
+   ]
+  },
   {
    "label": "Enhanced Recordings",
    "title": "Want U",
@@ -2883,23 +2900,6 @@
    "album_id": null,
    "track_ids": [
     "jevishy7"
-   ]
-  },
-  {
-   "label": "Enhanced Progressive",
-   "title": "Fade Away",
-   "artists": "Lycii",
-   "release_type": "Single",
-   "release_date": "2026-02-27",
-   "cover_url": "https://i.scdn.co/image/ab67616d0000b2739a98f95c3a3a0572c8980bb6",
-   "cover_source_url": "https://i.scdn.co/image/ab67616d0000b2739a98f95c3a3a0572c8980bb6",
-   "spotify_url": null,
-   "songstats_url": "https://songstats.com/track/q1rgf5mt/fade-away",
-   "songshare_url": "https://songshare.com/track/q1rgf5mt",
-   "track_count": 1,
-   "album_id": null,
-   "track_ids": [
-    "q1rgf5mt"
    ]
   },
   {
